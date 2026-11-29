@@ -1,0 +1,501 @@
+customer_unique_id,customer_state,customer_city,recency_days,frequency,monetary_value,r_score,f_band,m_score,rfm_segment
+c8460e4251689ba205045f3ea17884a1,RS,porto alegre,27,4,4655.88,5,3,5,Champions
+eae0a83d752b1dd32697e0e7b4221656,BA,cicero dantas,133,2,2783.01,4,2,5,Champions
+7b0eaf68a16e4808e5388c67345033c9,SP,ferraz de vasconcelos,108,2,2340.08,4,2,5,Champions
+6ddbc64bd04d40f7768ff088d94cbeb8,SP,campinas,148,2,2299.66,4,2,5,Champions
+1da09dd64e235e7c2f29a4faff33535c,RJ,niteroi,236,3,2164.40,3,3,5,Loyal Customers
+906a8a4ec9f3d4c3e64fa6d1c4fe6009,SP,sao jose do rio preto,46,2,2020.83,5,2,5,Champions
+0341bbd5c969923a0f801b9e2d10a7b8,RJ,petropolis,97,2,1999.68,5,2,5,Champions
+cef29e793e232d30250331804cdb7000,MG,belo horizonte,229,3,1906.68,3,3,5,Loyal Customers
+798c34ffa9047399853eab8ca7c0b9a0,MG,lavras,274,2,1812.19,3,2,5,Loyal Customers
+525cda9909aa001ebed396f6e55eae01,SC,timbo,28,2,1782.90,5,2,5,Champions
+4facc2e6fbc2bffab2fea92d2b4aa7e4,RS,porto alegre,22,4,1760.75,5,3,5,Champions
+397b44d5bb99eabf54ea9c2b41ebb905,RJ,niteroi,79,4,1756.53,5,3,5,Champions
+a1044dd75b74fbc485b040575a14acf0,SP,cerqueira cesar,258,2,1737.88,3,2,5,Loyal Customers
+5a494c648fde2d1ec4eb614274ea7159,BA,irece,180,2,1703.38,4,2,5,Champions
+87c9e7ba960e4c2e6bd786b162adc639,AL,maceio,114,2,1653.98,4,2,5,Champions
+fe81bb32c243a86b2f86fbf053fe6140,SP,sao paulo,75,5,1590.76,5,3,5,Champions
+fc24db02becd484accefaa5af59c18b1,SP,sorocaba,71,2,1588.95,5,2,5,Champions
+3ec83b54e0afb70def9480cd6b9097f7,SP,santa barbara d'oeste,189,2,1544.76,3,2,5,Loyal Customers
+231d36f5c4b238c26f449ffd98c79180,SC,morro da fumaca,119,2,1529.26,4,2,5,Champions
+012a218df8995d3ec3bb221828360c86,SP,pirapora do bom jesus,78,2,1510.38,5,2,5,Champions
+b248c92ec54199bedb1d603e0e6f98c6,SP,botucatu,195,2,1483.26,3,2,5,Loyal Customers
+4711348768db55c57a67aba080ead566,ES,vitoria,89,2,1478.20,5,2,5,Champions
+297ec5afd18366f5ba27520cc4954151,SP,sao paulo,115,3,1451.00,4,3,5,Champions
+fd03997c82649affc061d275ddf1f3d9,ES,serra,230,2,1447.02,3,2,5,Loyal Customers
+6e26bbeaa107ec34112c64e1ee31c0f5,RJ,rio de janeiro,245,2,1441.62,3,2,5,Loyal Customers
+1f98d2384ff7a372e6a2d3bb75cbcd54,MG,sao joao nepomuceno,95,2,1381.41,5,2,5,Champions
+a56df37f1251ec47d5ad53dab3043f38,RJ,armacao dos buzios,76,2,1321.63,5,2,5,Champions
+21bde4e982c4681021edabb899bcebfe,MG,patos de minas,261,2,1304.36,3,2,5,Loyal Customers
+12ab9334b1240d6d037f2b0102a49571,MG,uberaba,265,2,1297.47,3,2,5,Loyal Customers
+4e1cce07cd5937c69dacac3c8b13d965,SP,mococa,36,3,1294.60,5,3,5,Champions
+d387ea85dc301a91740e31360d355686,SP,sao joao da boa vista,99,3,1290.88,4,3,5,Champions
+d132b863416f85f2abb1a988ca05dd12,SP,santo andre,45,3,1276.52,5,3,5,Champions
+dff33bfc45ae0becc55ce9b50acd4073,AM,manaus,197,2,1275.75,3,2,5,Loyal Customers
+5457ae2c352c18e3bf5cba68301d96a8,SP,americo brasiliense,40,2,1274.03,5,2,5,Champions
+e35b2a3c980b6e0fc66c66b8e1122e93,SP,franca,181,2,1267.20,4,2,5,Champions
+33176de67c05eeed870fd49f234387a0,RS,cachoeirinha,92,3,1254.01,5,3,5,Champions
+d5419994a02a55d4b7cd00e77fabdbae,SP,ipero,272,2,1229.43,3,2,5,Loyal Customers
+e271fa40aa8fea4e0f304b3768b65d6a,SP,sao paulo,118,2,1225.08,4,2,5,Champions
+4644f1b187e390a08b4c66fb16c91364,SC,jaragua do sul,172,2,1219.32,4,2,5,Champions
+a5afb1cd8d3b8126d2d39a7a29880c09,RS,trindade do sul,69,2,1215.15,5,2,5,Champions
+3442a61b2d5bfd9d605d6943701ad650,SP,campinas,162,2,1214.78,4,2,5,Champions
+4c4b5dc90eb4e33188153ca3e7999f92,SP,carapicuiba,149,2,1189.34,4,2,5,Champions
+e246473a236ca29747182e7986dbdb7a,SP,guarulhos,217,2,1186.58,3,2,5,Loyal Customers
+d2ecc28fac1b377eefe7b209a895626a,RJ,rio de janeiro,274,2,1183.46,3,2,5,Loyal Customers
+3e43e6105506432c953e165fb2acf44c,SP,praia grande,189,9,1172.67,3,3,5,Loyal Customers
+3b97119ab53db4ae0144dff13c2ee26b,SC,apiuna,90,2,1170.78,5,2,5,Champions
+8bb910cd8c3b29e4acf2e94e3aaffbbf,MT,cuiaba,270,2,1131.08,3,2,5,Loyal Customers
+ca77025e7201e3b30c44b472ff346268,PE,recife,95,7,1122.72,5,3,5,Champions
+5e8f38a9a1c023f3db718edcf926a2db,BA,feira de santana,182,5,1114.18,4,3,5,Champions
+54982b0c374191195d5f433c7cccae90,MG,vazante,29,2,1098.33,5,2,5,Champions
+c143eafe10719dcc7dc0a855b2e3554d,RJ,rio de janeiro,195,2,1078.16,3,2,5,Loyal Customers
+08e5b38d7948d37fbb2a59fc5e175ab1,PB,joao pessoa,117,4,1056.33,4,3,5,Champions
+19bedfc18c92d4e7eb6ba318a6c2033c,RJ,rio de janeiro,150,2,1056.20,4,2,5,Champions
+345759b8cb3d30586551de1ca6905df0,SE,aracaju,63,2,1056.12,5,2,5,Champions
+c9f3502cccf5585cea25aa7de58f6cb5,SP,sao paulo,124,2,1050.00,4,2,5,Champions
+68497ce04e9b12cb402671a29acdf6a2,SC,xaxim,117,2,1047.15,4,2,5,Champions
+8a1e8b556fd5feb59a63729b5341e71a,PE,lagoa grande,43,2,1036.07,5,2,5,Champions
+bf1dd33f93c58ea45d677d7e871e098e,SP,sao paulo,89,2,1035.97,5,2,5,Champions
+dc813062e0fc23409cd255f7f53c7074,PE,garanhuns,12,6,1033.62,5,3,5,Champions
+9832ae2f7d3e5fa4c7a1a06e9551bc61,RJ,duque de caxias,133,3,1026.09,4,3,5,Champions
+070acf4df1234a6257809e4e79644481,MG,teofilo otoni,48,2,1011.02,5,2,5,Champions
+4e6588068c000d6f539cf24c66a96816,DF,brasilia,197,2,990.50,3,2,5,Loyal Customers
+456f6d64ecda1b968375d3a68eabfb5c,SP,embu das artes,56,2,989.59,5,2,5,Champions
+cb4f48aa5b4657435b012a65f2a122eb,MG,santa barbara,199,2,963.25,3,2,5,Loyal Customers
+1b6c7548a2a1f9037c1fd3ddfed95f33,MG,ituiutaba,202,7,959.01,3,3,5,Loyal Customers
+423d40b193638955a782839886648464,MG,juiz de fora,28,2,958.13,5,2,5,Champions
+839a04051a2c347397fd425d01fc3eb2,PR,foz do iguacu,26,2,945.95,5,2,5,Champions
+d27295915d486516b99c3aed8628e83b,RJ,rio de janeiro,141,2,944.57,4,2,5,Champions
+47c1a3033b8b77b3ab6e109eb4d5fdf3,SP,jandira,223,6,944.21,3,3,5,Loyal Customers
+62b8761192c86f4ead06f4a433096a2b,SC,navegantes,62,2,939.61,5,2,5,Champions
+0895c61a77b305efdfad13596c749c60,SP,campinas,146,2,923.40,4,2,5,Champions
+66f4eec9da64df09009a7f397c2a32b1,SP,sao paulo,223,2,914.15,3,2,5,Loyal Customers
+efce1ab3e96ccab8b1b464326bd22417,SP,sao paulo,161,2,904.72,4,2,5,Champions
+8d50f5eadf50201ccdcedfb9e2ac8455,SP,sao paulo,15,16,902.04,5,3,5,Champions
+4011b7579e894fa929d2de97b4928f41,MS,campo grande,180,2,888.50,4,2,5,Champions
+ac95cdab584cac0e86ce97a5399ecf79,MG,paracatu,149,2,886.12,4,2,5,Champions
+4754e3b66497719a91b36268ed9c5718,SP,tapiratiba,270,2,881.11,3,2,5,Loyal Customers
+45ca4053806ecd0f595c633184e0ff61,SP,sorocaba,139,2,879.86,4,2,5,Champions
+e1407f4d2fd92ed069307bb0b836615a,MA,balsas,175,2,873.10,4,2,5,Champions
+8901b2526349d372dd0bdf8d77af656d,MS,dourados,243,2,867.90,3,2,5,Loyal Customers
+4c0bac678bfb8ff0becd5b393b45a884,MG,belo horizonte,242,2,866.20,3,2,5,Loyal Customers
+dd8253fe17486f2e2cbff105e36e4a55,SP,jau,232,2,865.97,3,2,5,Loyal Customers
+b47715fad5cbc17bfb21e9ab646fdfb2,SP,balsamo,235,2,863.84,3,2,5,Loyal Customers
+4577881f7a6c10d8eb6bd7f7a82ffa86,SP,sao paulo,47,2,858.17,5,2,5,Champions
+12d8b5ed661190a3a08183644dfc504d,ES,montanha,125,4,857.95,4,3,5,Champions
+5d2dfd15300a557c1ddfad56a8460226,DF,brasilia,172,2,856.77,4,2,5,Champions
+8c21dd8c37144807c601f99f2a209dfb,GO,aparecida de goiania,107,3,848.02,4,3,5,Champions
+6419a1be8feac26ec793667b71cbaeb4,RJ,petropolis,252,3,841.98,3,3,5,Loyal Customers
+71f88e06eb78302859a034cd7d1877a1,PR,pato branco,113,2,826.38,4,2,5,Champions
+63cfc61cee11cbe306bff5857d00bfe4,RJ,rio de janeiro,99,6,826.32,4,3,5,Champions
+cecc19ff12c206e6368dd1e9c22a848d,SP,capao bonito,169,3,819.52,4,3,5,Champions
+2516f43838c4892e066fec28143efa64,MA,sao luis,205,2,815.43,3,2,5,Loyal Customers
+66ffab11964dda54f46a826323635120,SP,mogi das cruzes,227,2,814.85,3,2,5,Loyal Customers
+0f0b49d45120fcb28bda56e94bc85673,SP,bauru,209,2,812.72,3,2,5,Loyal Customers
+3ea4185126195c34ed9949d8e406d570,MG,belo horizonte,48,3,806.63,5,3,5,Champions
+56c8638e7c058b98aae6d74d2dd6ea23,MG,guaxupe,138,5,806.47,4,3,5,Champions
+22f6af8201369f9eb96592db3142b9c2,SE,capela,202,2,805.12,3,2,5,Loyal Customers
+633aa358e90a435dc47a30af5a0a832d,PR,colombo,45,2,804.12,5,2,5,Champions
+0d153268371aa25450d4117ff070277e,ES,cachoeiro de itapemirim,67,2,801.25,5,2,5,Champions
+dcee1e44ded6f1bfc5b4988d771243da,PA,belem,274,2,793.57,3,2,5,Loyal Customers
+a1874c5550d2f0bc14cc122164603713,RJ,rio de janeiro,104,4,790.67,4,3,5,Champions
+ab243cd9e788d689cc822380f59616e1,SP,campinas,215,3,788.81,3,3,5,Loyal Customers
+86b0aa3acd7e8f7427c8915780f5cd27,PA,belem,211,2,785.88,3,2,5,Loyal Customers
+ec2ddda7d56bc6dcf0e5e5f4b9f67fef,TO,araguaina,115,2,782.99,4,2,5,Champions
+b2e9a05d23ea17713b5d7799f2004f8e,SP,sao paulo,37,3,782.64,5,3,5,Champions
+8961b4ca2c5aceb7a78ea72c6e0c840a,SP,osasco,73,3,780.40,5,3,5,Champions
+738ffcf1017b584e9d2684b36e07469c,MA,sao luis,80,4,779.18,5,3,5,Champions
+73768eba15a0744371ca5521eb2e51f5,RJ,mage,244,2,773.90,3,2,5,Loyal Customers
+d0f6a442ee95ea8674c2d8ba325f41c0,RS,cachoeirinha,128,2,770.73,4,2,5,Champions
+ee3adea169ca02ca9bd1e80bc620856e,SP,diadema,245,2,770.62,3,2,5,Loyal Customers
+b39dde6dd619943190a8cc9aa6db38a4,SP,sao bernardo do campo,196,4,769.81,3,3,5,Loyal Customers
+1a13743254d9c8e6360106295947932f,RN,sao miguel,65,2,767.62,5,2,5,Champions
+557b158701bedbb76b856eb5f3af51b1,PB,joao pessoa,146,2,766.53,4,2,5,Champions
+862bcdd9344546914b93a16397a78791,MG,juiz de fora,266,2,763.60,3,2,5,Loyal Customers
+7d0983269f825d3112e5a64364b1258a,RR,boa vista,50,2,763.25,5,2,5,Champions
+3daa1c97a3155484f70c88b19c90dfb5,CE,guaiuba,48,2,762.05,5,2,5,Champions
+6469f99c1f9dfae7733b25662e7f1782,SP,santos,68,7,758.83,5,3,5,Champions
+d16f2966cda34d01f661bfc50635edb2,SP,sao paulo,67,2,758.59,5,2,5,Champions
+c4063084f01f085897c04bcbd81fcb69,RS,porto alegre,137,2,758.18,4,2,5,Champions
+bf429f20c75a39eab83442cda8e59832,RS,santo angelo,158,2,754.62,4,2,5,Champions
+c36acb527b8f2c464abd036b879f4ec8,RJ,rio de janeiro,93,2,753.74,5,2,5,Champions
+7db92cbb797de39eebe3bc986be820f8,SP,sao paulo,119,2,748.78,4,2,5,Champions
+394ac4de8f3acb14253c177f0e15bc58,SP,sao paulo,20,5,745.41,5,3,5,Champions
+4681829483318507ed55682649de6571,SP,sao paulo,217,2,742.78,3,2,5,Loyal Customers
+6f302f15a62c56b3100b67a81bfef328,SP,sao paulo,260,2,735.39,3,2,5,Loyal Customers
+75c7cb4037146f5c8e95ade4214396c5,SP,sao paulo,235,2,733.31,3,2,5,Loyal Customers
+da8ac849037c7201a41a4db0b1fa963e,SP,sao paulo,100,2,727.95,4,2,5,Champions
+c3a8c3c742829113458555ed8d300404,SP,sao paulo,146,2,726.11,4,2,5,Champions
+3de0c9303f39b7ccfe69ca11aee19cc6,SP,sao jose dos campos,132,3,725.80,4,3,5,Champions
+b1449986ee6516d3797d782b01c36e80,PA,parauapebas,223,2,718.49,3,2,5,Loyal Customers
+09baec50afccbb414f24bf8e0bc7c020,MG,belo horizonte,111,2,714.83,4,2,5,Champions
+acd7af4da419afee85373166387d5799,RJ,rio de janeiro,15,2,712.22,5,2,5,Champions
+455c17b35969ca198c17f2fc9e8eba1b,BA,salvador,178,3,704.33,4,3,5,Champions
+5bdb6f56a8fb4272b802f504bb6d1287,SP,joanopolis,210,3,704.09,3,3,5,Loyal Customers
+487b72af97cd4e1dcdfae25627f3ea8a,RJ,rio de janeiro,270,2,703.38,3,2,5,Loyal Customers
+72061fff095d8325b311ea24e2f4a2b5,MG,carmo do rio claro,266,2,699.80,3,2,5,Loyal Customers
+f561632522774ab728bb93f8f3ab5e61,SC,florianopolis,241,2,699.31,3,2,5,Loyal Customers
+cd6c68c5fad15e0a5a5c1150546704e0,SP,limeira,22,2,697.42,5,2,5,Champions
+e374f0ed9ec35b9af339460a75c4d096,GO,aparecida de goiania,199,2,694.55,3,2,5,Loyal Customers
+acaf5177d6de60fda7ce77c48abb5230,SP,suzano,145,3,693.20,4,3,5,Champions
+cee86ef4954e9d77f02cbc2276dd75e7,SP,duartina,108,2,691.93,4,2,5,Champions
+956eadf2280a25c360ccfc7b42b21313,AL,mar vermelho,125,2,689.02,4,2,5,Champions
+f43a741f2b86fc593b013959d7b34083,MG,belo horizonte,85,2,682.14,5,2,5,Champions
+801512ead4c9cbc98ecd208f45c975ec,RJ,rio de janeiro,20,2,678.35,5,2,5,Champions
+326489271c23dd3128b4480220e5232a,MG,uberlandia,112,2,673.84,4,2,5,Champions
+a7986e0208cca640dd67c245525231b2,RJ,rio de janeiro,192,2,671.49,3,2,5,Loyal Customers
+a66315c850c3712707754c1eca7a8069,SP,sao paulo,132,3,671.46,4,3,5,Champions
+c6b2ccbe75ac5addb40fcff5db96a5c1,MG,pirapora,59,2,668.04,5,2,5,Champions
+e60856952187516c3397a2c4ac63aac4,PE,recife,186,2,667.44,3,2,5,Loyal Customers
+c37cc6c1a59d81460a3059744f7ada1c,SC,correia pinto,75,4,663.02,5,3,5,Champions
+3797de5ad80619a55a3c0a8a034f5ae6,MG,betim,225,2,661.45,3,2,5,Loyal Customers
+70ad91901ad4330af432978ff134fc6f,SP,campinas,169,2,660.46,4,2,5,Champions
+44adda057b51a700d1e287783b02516e,SP,sao paulo,114,2,659.98,4,2,5,Champions
+282d49fddab8e95a8673a2a90072cf5c,MG,sete lagoas,66,2,655.09,5,2,5,Champions
+e226254ce0c6d5b7a7ef7218c9b5b518,SP,araras,119,3,650.62,4,3,5,Champions
+acea6bd29b8c1e3c6a8b266a8fb4475e,RO,porto velho,123,4,646.99,4,3,5,Champions
+473d9165586cfc6708841d07adf6c020,SP,sao paulo,111,2,645.98,4,2,5,Champions
+038301b43811478e1a8dc0e476eaf52e,SP,sao paulo,145,2,645.53,4,2,5,Champions
+e05757dc57fc38f5156c82e9e4444f8f,RJ,rio de janeiro,225,2,644.59,3,2,5,Loyal Customers
+4c5200f7d135c94fcd304cdd0af9837a,RJ,rio de janeiro,126,2,642.48,4,2,5,Champions
+796214f3f3b496b3b116986185984393,RJ,rio de janeiro,17,2,639.34,5,2,5,Champions
+b2bd387fdc3cf05931f0f897d607dc88,SP,ribeirao preto,183,4,638.77,4,3,5,Champions
+d4a5e9f19897de65433c9d97bf4b9f8e,SP,sao paulo,49,3,636.90,5,3,5,Champions
+e2492e4188991b6276a4a62a287a5451,SP,mogi das cruzes,147,3,636.80,4,3,5,Champions
+ce6160651998b40db0a0f3b9d69f7f3d,SP,santo andre,25,2,635.32,5,2,5,Champions
+6ff62b85b8dd35a3402d54618bdafec6,SP,sao paulo,211,2,629.46,3,2,5,Loyal Customers
+2e7c511f54e9d94776c606007d672a22,SP,campinas,147,2,628.95,4,2,5,Champions
+060f9ea0a180843fb91d4923b6d01bea,RS,girua,178,2,628.63,4,2,5,Champions
+a3dc27d87234f862d7e61a0148c77fa9,SP,guarulhos,144,3,628.63,4,3,5,Champions
+4291db0da71914754618cd789aebcd56,SP,conchas,34,2,627.74,5,2,5,Champions
+2b6ce149982204423f4efac29701255a,MG,belo horizonte,240,2,626.82,3,2,5,Loyal Customers
+7ea3dc64a652d699ace3048e904c561b,MG,lagoa da prata,272,2,624.95,3,2,5,Loyal Customers
+7849336c1b7785f258ffef06aedbd216,SP,amparo,42,3,622.56,5,3,5,Champions
+d3857f98166ef23ca95d44cbe9b1828c,GO,goiania,120,2,621.32,4,2,5,Champions
+3660e33bc132658a08c234cc82e6d0cc,SP,sao paulo,238,2,620.37,3,2,5,Loyal Customers
+93eeb8745a219d35b7e32d796528b681,RJ,niteroi,57,2,616.41,5,2,5,Champions
+a017de101a9c4fab4995c1bc81e737ea,SP,sao paulo,108,2,615.33,4,2,5,Champions
+f8f6ed51ded0d4757a6153f5ce0f8906,SC,balneario camboriu,132,2,613.05,4,2,5,Champions
+a982bd0fec12d781fecd9f1e17cb81bf,BA,nucleo residencial pilar,191,2,609.67,3,2,5,Loyal Customers
+1373e04979cfa0fb2092909abbd57f25,BA,valenca,124,3,609.12,4,3,5,Champions
+4658b26bcea972ed0b86a5f8c61718be,PR,apucarana,86,2,608.88,5,2,5,Champions
+21a2d9dc71459dbd3dad219cb9681964,MG,uberlandia,197,2,608.39,3,2,5,Loyal Customers
+e9523749328fe82cd18a39f8611a69b9,MG,belo horizonte,135,2,607.39,4,2,5,Champions
+35ecdf6858edc6427223b64804cf028e,MA,sao luis,157,5,603.90,4,3,5,Champions
+02e9109b7e0a985108b43e573b6afb23,SP,sao paulo,113,3,602.73,4,3,5,Champions
+b50e2c316ac14c5ad88a269716fe3662,SP,sao paulo,149,2,597.54,4,2,5,Champions
+1500da334da019c68fda219f942ba38a,RS,caxias do sul,113,2,596.76,4,2,5,Champions
+bbf65e7823171a84e70a495dd6c34ceb,SP,santos,82,2,591.98,5,2,5,Champions
+dee6a650840de087ac42c4367bc9baf3,SP,taubate,235,2,591.56,3,2,5,Loyal Customers
+7d904a4755e206a3e308a1f03d4a3a7c,SP,campinas,204,2,585.91,3,2,5,Loyal Customers
+4092bf290aa60e4f2d4a0dcc2f38c954,SP,sao paulo,71,2,583.77,5,2,5,Champions
+c893e6fe915add1b28ef934048f0023e,SP,rio claro,63,2,583.32,5,2,5,Champions
+973f2fba63a7eb540f8860b0c75b63cb,RS,porto alegre,68,2,581.67,5,2,5,Champions
+d26c616e241736e0c1c1ab14150239e7,RJ,niteroi,112,3,579.78,4,3,5,Champions
+73a218a376e1c8e6a31799484fe514b8,MG,belo horizonte,138,2,579.60,4,2,5,Champions
+fc2261ae2c583aa2e68241456a6467c8,PR,primeiro de maio,114,2,579.11,4,2,5,Champions
+a5c93e7b12545f61cbf92efa2d77f1f3,SP,birigui,191,2,578.81,3,2,5,Loyal Customers
+99bf2e03eb1ef8f29fd57ad10fd75e48,CE,fortaleza,126,2,574.36,4,2,5,Champions
+3c5e1130694632f44051b23fd86ad9e2,PR,pinhais,141,2,573.45,4,2,5,Champions
+87914dda99d76004bfd05778028fa7e8,SP,sao carlos,231,2,571.54,3,2,5,Loyal Customers
+b9badb100ff8ecc16a403111209e3a06,SP,sao paulo,30,2,570.68,5,2,5,Champions
+9d42d5ee226121b6dc867197ce0529cc,GO,piranhas,73,2,570.30,5,2,5,Champions
+4f8e0cd35c770318d9e8874c2956345a,MG,itajuba,162,2,567.00,4,2,5,Champions
+5d8f5f50fd2c7fbe8b335d945105a37f,SP,sao paulo,148,2,566.91,4,2,5,Champions
+e4d18909afd252a0289765acc614d3e0,SP,sao paulo,57,2,564.08,5,2,5,Champions
+b463aa86422087e97281b2787590fb0d,SP,sao paulo,215,2,562.82,3,2,5,Loyal Customers
+ec6a85d8bf9c7a514c411a1287643d1d,RJ,teresopolis,272,2,560.18,3,2,5,Loyal Customers
+cd86f2b40a6183a8212f9053bb0aaf8a,SP,limeira,169,2,559.31,4,2,5,Champions
+21421ba1bd92005a3b48e6a745e9b8bb,SP,guarulhos,215,2,557.45,3,2,5,Loyal Customers
+ec7f1811826ab04a27a92197bc40c888,RJ,rio de janeiro,259,4,556.94,3,3,5,Loyal Customers
+1501fb94311512e6b98462d159e05a23,SP,sao paulo,141,2,556.58,4,2,5,Champions
+64df076fb557552498049bb07ed1cd5f,RJ,rio de janeiro,117,3,554.24,4,3,5,Champions
+4bbaf6f7a10a7e26a8777aa5cb6d5864,RJ,rio de janeiro,171,3,554.09,4,3,5,Champions
+240f980f7c03e873c538e86792646919,SE,itabaiana,28,2,553.80,5,2,5,Champions
+3c555d15cca5369965d1759ad9530a66,RJ,rio de janeiro,114,2,552.51,4,2,5,Champions
+322740034480eb5fe9d14398aee49d4b,MT,rondonopolis,153,2,549.29,4,2,5,Champions
+665f8bbe2cf428657aeb0572c27fef58,SP,piracicaba,232,2,547.77,3,2,5,Loyal Customers
+27eecff5a6338f7c36c78ad05eacc575,PR,xambre,19,2,547.74,5,2,5,Champions
+cd0e1d42225b7f4cf78a382e4f57e704,SP,sao paulo,72,2,543.87,5,2,5,Champions
+b4be8ffe5a39196f0098f30316f7d7a1,RJ,porciuncula,101,2,542.80,4,2,5,Champions
+1cbda36ee89944baa7a738ddbdc4679a,RJ,niteroi,118,2,540.72,4,2,5,Champions
+f0e310a6839dce9de1638e0fe5ab282a,ES,vitoria,152,6,540.69,4,3,5,Champions
+a72a2d4e19868dba726c0e6f49198c7e,GO,firminopolis,21,3,538.33,5,3,5,Champions
+821e75291b1ad362e614c0ea79fc95a6,SP,itaquaquecetuba,43,3,537.44,5,3,5,Champions
+7330a3475a2c65878c2c9b95266bef04,PR,curitiba,182,2,534.11,4,2,5,Champions
+0e4d012fac3d20c033e0284fb6d2ea6a,MG,mato verde,14,2,532.48,5,2,5,Champions
+7e1681f9bb31800364869a2cdbe289db,RJ,rio de janeiro,203,3,532.44,3,3,5,Loyal Customers
+07f765655f560c8624267665ce23675a,RS,vera cruz,140,2,530.77,4,2,5,Champions
+de34b16117594161a6a89c50b289d35a,SP,santo andre,230,5,530.38,3,3,5,Loyal Customers
+4ef6c02126b21225e011b242f9f79c6f,SP,sao jose do rio preto,265,2,528.29,3,2,5,Loyal Customers
+54ed3f082c9e7725a0e26e9e682fc825,PE,recife,234,2,524.82,3,2,5,Loyal Customers
+8194a6cea93c5c653e7956f0b962b5f7,SP,sao paulo,192,2,524.77,3,2,5,Loyal Customers
+87b3f231705783eb2217e25851c0a45d,MG,juiz de fora,123,2,523.12,4,2,5,Champions
+b8d31a82b1bb71983bbc08e4751baeab,SP,sao paulo,261,2,522.93,3,2,5,Loyal Customers
+8ec31beb5c890497f1872b5986d3cc26,DF,brasilia,101,2,519.94,4,2,5,Champions
+b7b162291adff744d6f3c6450557ffee,SC,petrolandia,39,3,519.24,5,3,5,Champions
+1a27a558aac4c4bfe3642b8c9bffcf4f,SP,parapua,33,2,518.49,5,2,5,Champions
+0a61b571f594b6919601bcf3380da7f7,MG,belo horizonte,235,3,518.02,3,3,5,Loyal Customers
+bc98051cee7c0111167e6f40a4ed76f6,RS,porto alegre,173,2,517.51,4,2,5,Champions
+2b0d2a4ffe3906cd18019c2463cfeee9,SP,indaiatuba,63,2,517.00,5,2,5,Champions
+c7c19110042036e6266adc998cbf1289,CE,acarau,31,3,515.55,5,3,5,Champions
+f8bc1d81f395f6239a2a5ab1b9edf1ab,MG,belo horizonte,15,3,515.10,5,3,5,Champions
+ad97668eed5826a5d800b15351bea269,SP,sao paulo,64,2,514.67,5,2,5,Champions
+a029899dd8534557a81c369475ff80c8,GO,morrinhos,126,3,511.29,4,3,5,Champions
+5ad84888519e10ff52d8af00641d41bc,RJ,rio de janeiro,32,2,507.94,5,2,5,Champions
+b896655e2083a1d76b7b85df8fc86e40,SP,francisco morato,60,4,507.06,5,3,5,Champions
+3a4acf4c4c97cc25075d29f8d29f405b,SP,itaju,107,2,506.23,4,2,5,Champions
+0dc81b520ef7db9cb44bb075e129dcf8,RJ,rio de janeiro,78,2,504.95,5,2,5,Champions
+a7f8b23aaf522616c6c7daa2a3753247,PB,joao pessoa,274,2,504.82,3,2,5,Loyal Customers
+25c88b7eff936d6a6fed64142b760035,RJ,rio de janeiro,49,2,504.76,5,2,5,Champions
+4d7b6c39aa3c7b53acb8058e4094a593,SP,sao paulo,9,2,502.74,5,2,5,Champions
+0df55f5accedda71bda8f4c7f590951f,SP,santa rosa de viterbo,202,2,501.44,3,2,5,Loyal Customers
+3a43af6775cec872d9a3c80707eb3336,SP,sao paulo,120,2,501.03,4,2,5,Champions
+873e4275daabf5ab6eff5331277244a4,RJ,niteroi,182,2,500.30,4,2,5,Champions
+879ee1f90476a2fad74aec4f9c9961b3,SP,campinas,176,2,500.15,4,2,5,Champions
+55f21db4f9a353dcee5b774f750c65a1,ES,alfredo chaves,93,2,499.35,5,2,5,Champions
+941c336ba35bc4cbd3c5bda62cfaa767,BA,rio do pires,189,2,498.52,3,2,5,Loyal Customers
+44dbd08cc06662e0ca8ac504aac75f18,PR,sao jose dos pinhais,135,2,498.50,4,2,5,Champions
+059e7585d8fcd2430a33375bdbcbb990,SP,sao paulo,16,2,498.47,5,2,5,Champions
+a2d8125361b16f316df65f4603b88e23,RS,gravatai,178,2,498.22,4,2,5,Champions
+49e6749fd8bf4a9218457eb19a92e200,BA,jacaraci,273,2,497.84,3,2,5,Loyal Customers
+5dbba6c01268a8ad43f79157bf4454a0,AC,rio branco,199,2,496.87,3,2,5,Loyal Customers
+6f1b9f60ea8ee748140353648c2d8d8f,RJ,teresopolis,75,2,496.76,5,2,5,Champions
+7fb211f99a01b4971fd1e07e3a256458,PA,belem,42,2,496.55,5,2,5,Champions
+f8c74f26f568c1b52cd212e700e977df,RN,natal,146,2,496.30,4,2,5,Champions
+032b3a42598667caf2e099999b9dc1b9,RS,canoas,42,2,495.96,5,2,5,Champions
+ec449149317e67f234b1cf7fe9fc966c,PR,londrina,190,2,495.57,3,2,5,Loyal Customers
+012452d40dafae4df401bced74cdb490,SP,sao paulo,113,2,495.33,4,2,5,Champions
+f25c82f041560f45f4a408157ff3a5de,SP,atibaia,41,2,495.25,5,2,5,Champions
+94aea9aae532453c72b6afbfe0eaec10,SP,americana,229,2,495.17,3,2,5,Loyal Customers
+1f9756abd497b76eeccb492bfe91df35,PI,teresina,129,2,493.85,4,2,5,Champions
+d60483078c0c81748581f80d355bbcba,SP,guarulhos,57,2,491.34,5,2,5,Champions
+ce8b665ad7a00dfee2a4fbd19dedb82a,RJ,rio de janeiro,191,2,490.59,3,2,5,Loyal Customers
+4e65032f1f574189fb793bac5a867bbc,SP,sao caetano do sul,82,5,490.41,5,3,5,Champions
+221ae88140600106a982acb69a0add50,RS,cachoeira do sul,175,2,489.99,4,2,5,Champions
+a8060584a077038962852f3184a4571e,MG,ipatinga,32,2,488.76,5,2,5,Champions
+bb804ab3b59099c10245f17159faf55e,GO,pontalina,41,2,488.72,5,2,5,Champions
+d08c29302907086e8fe823369542f3ae,RJ,angra dos reis,12,2,488.46,5,2,5,Champions
+29f8e372b3b1d42ad2e00a0b976bfc34,SP,osasco,127,2,487.88,4,2,5,Champions
+ec441c1966bfa602976763f330fc5168,SP,sao paulo,145,2,487.69,4,2,5,Champions
+dd9b235dbe7d48c82caca4da097a2240,SP,sao carlos,111,2,486.71,4,2,5,Champions
+803c530613f5c4ee03502be0d6894de0,SP,sao jose dos campos,159,3,486.23,4,3,5,Champions
+97e5501feb2532ef0e124d2dc4e86537,SC,chapeco,88,2,485.91,5,2,5,Champions
+f9b5d3c8bd2dc9c26ff00bde73171554,BA,maracas,43,2,485.38,5,2,5,Champions
+cb57be427d5e8c06c10cdd1540df1e00,RJ,rio de janeiro,274,2,485.23,3,2,5,Loyal Customers
+bfe14bfa136397036c4fd0cade75c68c,ES,cariacica,34,2,484.54,5,2,5,Champions
+07ff81a9676efa0286ddd3f09e7c0063,SC,florianopolis,85,2,484.32,5,2,5,Champions
+2ddc001b620bd90d0f4378cfde1db887,SP,osasco,153,4,483.33,4,3,5,Champions
+c937a5d7fe89380c128d9b8746495474,RJ,nova iguacu,221,2,483.25,3,2,5,Loyal Customers
+aebdb8f05f5ebf99f858c1a75fb7035a,PR,ponta grossa,56,2,482.60,5,2,5,Champions
+25a1ad8a564d758f233c587cc657aa4b,SP,paraiso,113,2,482.52,4,2,5,Champions
+32fb60e2ce6a1f62eeccbc2d33046072,SP,sao paulo,29,2,481.25,5,2,5,Champions
+26a6e3e036636ef1d5636f98b66094cc,SP,sao joaquim da barra,77,3,480.52,5,3,5,Champions
+77c213e10acbd145d50fcb035d0e86d9,ES,guacui,147,2,479.95,4,2,5,Champions
+6345e3b3ba5ee47685e29ec5febc8155,SP,barueri,136,2,479.08,4,2,5,Champions
+f121995493925a5ef0b46a13f594e0ab,SP,sao paulo,231,2,477.64,3,2,5,Loyal Customers
+0e78a1b66adee5bb3a6f014714f79cf4,RJ,rio de janeiro,152,2,477.44,4,2,5,Champions
+d75a854dd5534f42bfac3299ac2d0b33,TO,sitio novo do tocantins,175,2,476.27,4,2,5,Champions
+7a380cb5434e6b6b5b37d45bb99dbe8a,SP,sao bernardo do campo,85,2,476.18,5,2,5,Champions
+494e887fef923d79982b3c0e1ab49cdd,SP,sao paulo,37,2,475.64,5,2,5,Champions
+071fb07419a29c8ba143831082e0320a,SP,barueri,237,2,475.11,3,2,5,Loyal Customers
+d0175fc564515a47e95bcfdf40e6bc07,RS,gravatai,84,2,474.61,5,2,5,Champions
+e9c905c9d93eadb270434d5f1de50fee,PR,nova londrina,127,2,474.54,4,2,5,Champions
+1f98e3467d2b48dfb44fc12b137d3447,SP,sao paulo,241,2,473.97,3,2,5,Loyal Customers
+8b51f29aa215ec74a25baf5bd24ed90c,SP,sao roque,88,2,473.05,5,2,5,Champions
+1506abf10c09a2872e24d79f33e4eb12,SP,campinas,152,2,470.90,4,2,5,Champions
+c17526359e1068290ebf7dd22a856de7,SP,varzea paulista,155,2,470.25,4,2,5,Champions
+ddcbd9c87bce192fc14812129a7894da,SP,sao paulo,157,2,470.20,4,2,5,Champions
+9eaed62db4e25ad2ac2fcdec58a8e6cc,SP,sao paulo,159,2,470.02,4,2,5,Champions
+b52b8debdefe66d4c0d7f44d9b4ff088,RJ,armacao dos buzios,28,2,469.12,5,2,5,Champions
+683459cab0129375a071efb00da7c191,SP,piracicaba,10,2,467.58,5,2,5,Champions
+8fdb30046559b506b2ea1588cdfded0d,RJ,rio de janeiro,41,2,464.13,5,2,5,Champions
+b495d807ccbd38ea1be486a826c88008,SP,guaruja,62,3,464.07,5,3,5,Champions
+155af62b6c947689a67af5c16acd5c55,MG,novo cruzeiro,202,2,463.72,3,2,5,Loyal Customers
+b4b0901bb872cf9972b32a05733b3394,MG,varginha,37,2,463.29,5,2,5,Champions
+01f2285f85a1c603eb7ef755ad311769,MG,ipatinga,96,2,463.04,5,2,5,Champions
+a176838867d89ed62981cdf02b7ca3e1,PR,londrina,184,2,461.08,3,2,5,Loyal Customers
+b5d391e8447d5ae0f8b852be83249e07,SP,mairinque,21,2,460.37,5,2,5,Champions
+c297bb9230dc3152522d0c2b4caa7a1a,SP,mogi das cruzes,195,2,460.27,3,2,5,Loyal Customers
+70aa9ef908248a2ec9e03b77ce1ff357,SP,guarulhos,106,2,457.55,4,2,5,Champions
+0361e980b28826f4d286ac144d9b319a,PR,arapongas,65,2,456.92,5,2,5,Champions
+941590fb8aef66b3a8352fe7c691879e,BA,serrinha,85,2,455.61,5,2,5,Champions
+86b3fe2ecd895fa35d303e2a49b3130b,RJ,macae,87,2,455.53,5,2,5,Champions
+291d020953194db1b8578ff8d9959c62,SP,guaracai,93,2,455.40,5,2,5,Champions
+257a0a891aa05c945617ad8f097645bd,MG,belo horizonte,241,2,454.72,3,2,5,Loyal Customers
+954456f376f79dfa36460750500f7dc6,SC,florianopolis,137,2,452.86,4,2,5,Champions
+74cb1ad7e6d5674325c1f99b5ea30d82,SP,sao paulo,154,5,451.17,4,3,5,Champions
+cc025521d96a3005316b61cde71907db,RJ,rio de janeiro,196,2,450.78,3,2,5,Loyal Customers
+5126071e8e67f61789f6ce9f3af56143,SP,sorocaba,258,2,450.22,3,2,5,Loyal Customers
+b9544dcc09004b3b28e388ed130e50f1,RJ,rio de janeiro,174,2,449.17,4,2,5,Champions
+e8001d7ab27230c1f2fb39aa63aea136,RJ,itaperuna,85,2,449.16,5,2,5,Champions
+10bf8afdd66da75c386fbacf04c85710,SP,guarulhos,165,2,449.00,4,2,5,Champions
+549a24530925587e2faddb35f667e458,SP,amparo,34,3,448.50,5,3,5,Champions
+f6dc4789e4669873c35f8f92fdbed89f,SP,ribeirao preto,26,2,448.31,5,2,5,Champions
+6dcf48fcc0c4d96dd7af8a0897ae9de8,SC,florianopolis,49,2,447.27,5,2,5,Champions
+2fa63db193ecb500d4058cae36026f8f,PB,pombal,134,2,446.16,4,2,5,Champions
+a253d10c681ebc4ee987907d2fd156ce,RJ,rio de janeiro,113,2,445.87,4,2,5,Champions
+89e3027de49c3012858cfeb7f5a34f59,RJ,sao goncalo,132,2,444.59,4,2,5,Champions
+688d5274462f91fa0332582b748ce41d,SP,registro,237,2,444.17,3,2,5,Loyal Customers
+7ab8841bae70453e6b6fd543de86b90e,MG,andradas,124,2,444.07,4,2,5,Champions
+5616f75d22507069b5383854a1d8c414,MG,belo horizonte,190,2,443.58,3,2,5,Loyal Customers
+f8d1720cca57b3c6961eb25114347ade,SP,pindamonhangaba,124,2,443.12,4,2,5,Champions
+d3e6520dde5fda9917fb56ffc3066d66,RS,passo fundo,164,2,442.77,4,2,5,Champions
+065938485846aa5adc196cb536de42e0,MG,belo horizonte,193,2,442.19,3,2,5,Loyal Customers
+f96be73d5c1d3bfe8fcba7924798ba91,SP,rio claro,109,2,440.55,4,2,5,Champions
+151e9edb34867eaece4d6e7ae188f261,PE,recife,76,2,439.54,5,2,5,Champions
+9689908caf4de73724feed92175d867a,RJ,saquarema,32,3,439.39,5,3,5,Champions
+7305430719d715992b00be82af4a6aa8,RS,porto alegre,19,4,439.31,5,3,5,Champions
+5e0aa142dc4760e62a74c1830cbf91b1,ES,boa esperanca,201,2,438.55,3,2,5,Loyal Customers
+dca9a13536adcef18c6c5859487347b1,SP,sao paulo,171,2,437.08,4,2,5,Champions
+e016365b624d1755f3e2d0e8f1631ebb,PA,rio maria,200,3,435.57,3,3,5,Loyal Customers
+9b352d0736779ff0e21fcbd59a7141b3,RJ,rio de janeiro,28,2,435.45,5,2,5,Champions
+ecc6d0f3eb9435df737e1f0d9a1c6d3f,SP,ribeirao preto,130,2,435.14,4,2,5,Champions
+f257deaa49d5e0a8c5fde46dfc350e52,SP,varzea paulista,34,2,433.58,5,2,5,Champions
+124ef8d5acc80858c69d34e3e08b572d,RS,erval grande,47,2,432.74,5,2,5,Champions
+eed4189bfc1ea0c708e927cf93d63bdf,ES,domingos martins,237,2,432.69,3,2,5,Loyal Customers
+cdc8b0d152b868db7e28de59f642c94a,PE,caruaru,61,2,432.56,5,2,5,Champions
+cddc66766972c6d5da2fdd80fcefe1f0,SP,osvaldo cruz,167,2,431.05,4,2,5,Champions
+099fad9e8f7dfbd0412c300bcc697e0b,MA,imperatriz,111,2,430.79,4,2,5,Champions
+d3359a56d96666ac0c21bb01e7a61c95,SP,sao paulo,167,4,428.38,4,3,5,Champions
+a0abd26659c9914690cbd3320d39fd96,RS,canoas,73,4,426.12,5,3,5,Champions
+cc2bef54fa72102dca9777ff483f75a5,SP,sao jose dos campos,61,2,425.97,5,2,5,Champions
+925751a747a151a7fa97f2f686d028c3,PE,recife,157,2,425.94,4,2,5,Champions
+8e0275b5c7fb6f05e312a1079a674410,RS,porto alegre,271,2,425.46,3,2,5,Loyal Customers
+0c1201c04330536234aaa49b396745d4,SP,araras,30,2,425.44,5,2,5,Champions
+175b8225bdd99e95a64e07a6c06e8746,SP,piracicaba,221,2,425.24,3,2,5,Loyal Customers
+ddeb6f3566dcf17cb455271ac103a73f,SP,sao joao da boa vista,216,2,424.49,3,2,5,Loyal Customers
+1ca845c3b11ba93c4ac5182ab9c1197e,PR,curitiba,152,2,424.32,4,2,5,Champions
+e11a1b428e150830944b665cb6b2d5da,BA,salvador,260,2,421.47,3,2,5,Loyal Customers
+2ae6a57dcdd2f1424598fc480cbf698a,SP,sao paulo,198,2,421.41,3,2,5,Loyal Customers
+935b9c5a3162185f88dac06d8d08d623,SP,rio grande da serra,123,3,421.32,4,3,5,Champions
+408aee96c75632a92e5079eee61da399,SP,sao paulo,75,2,419.40,5,2,5,Champions
+9abba9caa203cd4344b8c918d6ade26e,SC,florianopolis,195,2,419.38,3,2,5,Loyal Customers
+9cc5a07f169a1606fd347a56683e6ea6,RJ,rio de janeiro,13,4,419.25,5,3,5,Champions
+65571628698194dbda526c22f5ed2317,RJ,rio de janeiro,47,2,418.94,5,2,5,Champions
+d366cfc097d250c153a712cebfc7d94a,SC,palhoca,212,2,418.93,3,2,5,Loyal Customers
+eb4520b16c32518b6615f2d50f1be1bb,SP,bauru,40,2,418.68,5,2,5,Champions
+24072811917876a84c81166f96aed0c1,MG,sao pedro dos ferros,90,2,418.63,5,2,5,Champions
+51d11e5abc725531b3a2fd56456885fa,SP,sao paulo,202,2,417.76,3,2,5,Loyal Customers
+384d6654ad80e9f1426b7a4ef9e40997,SP,paulinia,168,2,417.53,4,2,5,Champions
+c1977e8e3ea0900e70cd1dd70123d382,SP,votuporanga,274,2,417.17,3,2,5,Loyal Customers
+b17ed96ffdf66518b4cf65e328298e7b,RJ,nova iguacu,180,2,416.87,4,2,5,Champions
+50cd97d731f3f5e3f321673c2671a23d,SP,mogi das cruzes,259,3,416.39,3,3,5,Loyal Customers
+ead394416d4f85207932cc124eb145e2,SP,sao paulo,274,2,416.36,3,2,5,Loyal Customers
+3fdc39171d444e1a1cd4da98ac2e4adb,PR,curitiba,146,2,414.94,4,2,5,Champions
+213b36024bb0b8261de0ffbd652ebc34,SP,indaiatuba,101,2,414.41,4,2,5,Champions
+af4fa1cf57ef7ad8c28fdb80f86258d0,PR,cianorte,187,2,413.79,3,2,5,Loyal Customers
+26e025af2347c3968f6a578f853a9da2,CE,hidrolandia,113,2,413.12,4,2,5,Champions
+b2c913a0723c7737e11067861e061913,RJ,petropolis,50,2,410.90,5,2,5,Champions
+ed4c785e11a78a73c48fa3af98008292,MG,teofilo otoni,108,2,409.70,4,2,5,Champions
+54732c804725f94304b9f2d1107a3d6e,SC,florianopolis,171,2,408.96,4,2,5,Champions
+da2b78576894a7f95d45bfd20250cc54,SP,sao paulo,274,3,408.70,3,3,5,Loyal Customers
+ea09b32bf96ba057088e140c6bec60da,SP,sao paulo,121,2,408.44,4,2,5,Champions
+9fdf694ddd72ea586dc72ceb7a0d2d91,GO,pires do rio,211,2,408.18,3,2,5,Loyal Customers
+fdb47f6659321662dce6524a8c629d0b,SP,sao paulo,272,2,407.56,3,2,5,Loyal Customers
+99d697dd68fad729283560abe0adae43,RJ,sao goncalo,237,2,407.22,3,2,5,Loyal Customers
+a7f45c1961dbd98e7a14f3d38ea11c06,SP,sao bernardo do campo,48,2,407.02,5,2,5,Champions
+409fffcdaf4d0eb689458f1df6b2c240,SP,sao caetano do sul,229,2,406.15,3,2,5,Loyal Customers
+2f87ccd8d2d676d667a844ee5c6a17bd,RS,caxias do sul,230,2,405.52,3,2,5,Loyal Customers
+08c07c761592a71b85136aa4fe76a6f4,BA,valente,151,3,405.03,4,3,5,Champions
+8f6ce2295bdbec03cd50e34b4bd7ba0a,RJ,rio de janeiro,35,3,405.02,5,3,5,Champions
+527c6fbbe85cdf78ff1645e0a71e266f,SP,sao paulo,224,2,404.27,3,2,5,Loyal Customers
+35b45b906d1450b3540dc96692f58583,SP,bauru,68,2,404.14,5,2,5,Champions
+8cd6f80d3c3994e2060d46ec07ff0b0a,MG,jequitinhonha,22,3,403.85,5,3,5,Champions
+a2b7188b91416738f3f713f6e107f276,RS,porto alegre,197,2,403.54,3,2,5,Loyal Customers
+5fe117882be55ee9ad0d6c6c56d11019,RS,porto alegre,23,2,402.76,5,2,5,Champions
+4dcabe94c61f202327839a734955b0cf,SP,sao paulo,181,2,402.13,4,2,5,Champions
+61fe766e454d5e750b33250035b4311d,PR,curitiba,17,2,401.07,5,2,5,Champions
+1a29e9f39d667f12684910a8edc4b56c,RS,pelotas,202,2,400.51,3,2,5,Loyal Customers
+c0118e2c0a037c31aeca71d0b81f66a1,SP,estiva gerbi,159,3,400.48,4,3,5,Champions
+2c6a91479a7dc00d8c9d650d8dee88ca,SC,navegantes,231,2,399.53,3,2,5,Loyal Customers
+208fe9aa6033a77419f8f503b7698e03,RS,sao leopoldo,29,2,398.68,5,2,5,Champions
+afed5a21e94b4e3e5fbe6c7e4bc92f4c,SP,salto,133,2,397.30,4,2,5,Champions
+2b4efa2bb0d9e62ee5e197cacd93c0d6,MG,cambui,219,2,396.02,3,2,5,Loyal Customers
+a6e56ce065f297714559452de03a2ca6,MG,ituiutaba,52,2,395.99,5,2,5,Champions
+62a25a159f9fd2ab7c882d9407f49aa9,MG,uba,271,2,395.55,3,2,5,Loyal Customers
+819c65629034acc8a0e1c096c2c6715d,RJ,mage,35,2,395.29,5,2,5,Champions
+9c08d6f85c7fcec4b08ead25590c0af7,SP,sao paulo,96,3,393.08,5,3,5,Champions
+6197167907273be5ee2c7ab59d4ec8e1,PR,pinhao,220,2,392.54,3,2,5,Loyal Customers
+1225c9614c5129a3085416d30d50e143,MG,nova lima,181,2,392.28,4,2,5,Champions
+2c3ed77b92cba1f5622b5ccaa1792b8b,RJ,rio de janeiro,220,2,391.80,3,2,5,Loyal Customers
+388661387449408a9ab88ea55c9f1a0f,MG,januaria,183,2,391.29,3,2,5,Loyal Customers
+6871b052a835417d6d2e11153e0d3c2c,SP,bertioga,191,2,391.19,3,2,5,Loyal Customers
+3fe3e628c6c7a15ae96416826a4c5952,SP,poa,17,2,390.93,5,2,5,Champions
+f4d1502ace38b0df6f052a5544add9f4,RJ,sao joao de meriti,146,3,390.47,4,3,5,Champions
+861e2a5848de1a3e8fa544236a8369f9,SP,sao paulo,263,2,390.02,3,2,5,Loyal Customers
+2dacd79aa5d1a86240b37b6c588de551,BA,itabuna,188,2,389.49,3,2,5,Loyal Customers
+271d3cdd872021b1b6669ad93e8b856b,SP,carapicuiba,203,2,388.71,3,2,5,Loyal Customers
+81ede855f58f99b76014d66d161e7a23,SP,sao paulo,256,2,388.00,3,2,5,Loyal Customers
+b64d39d1e77c4d9a7e7d002ad7552178,ES,serra,53,2,387.49,5,2,5,Champions
+c27a30338b5d9d59399825f77e7dcc61,MA,sao luis,85,3,387.44,5,3,5,Champions
+9263a6fc47a37b8b71cecfeb1defda4a,RJ,rio de janeiro,45,2,387.17,5,2,5,Champions
+0ee57f62666561b72f2ceacad0230cbf,SP,sao caetano do sul,76,2,386.41,5,2,5,Champions
+1772c0fbee58b154da028487de51b74c,SP,sao paulo,48,2,386.29,5,2,5,Champions
+aa3d117e569361959283b1e267bb785d,SP,sao paulo,185,2,385.57,3,2,5,Loyal Customers
+323ff9fd6b4a3edcdf3039e1fb213eb6,GO,uruacu,61,2,384.86,5,2,5,Champions
+0807baeeeaa1309effbd9a9dee41ab17,SP,campinas,119,2,384.44,4,2,5,Champions
+24391449252cf6db04ce271b2a208d83,MG,dores do indaia,140,2,384.12,4,2,5,Champions
+8ffa5e9fcc3da23113128e94d1c75706,MG,visconde do rio branco,185,2,384.02,3,2,5,Loyal Customers
+7d0b1773dc928e29e86a230ca9557d08,SP,osasco,134,2,382.02,4,2,5,Champions
+89be58cbdd6ef318e3ed93fdb22be178,SP,itapeva,162,2,382.00,4,2,5,Champions
+51d8d985d769925b981b4a34ddf6dfc6,MG,bom jesus do galho,124,2,381.33,4,2,5,Champions
+17a2d93cb1aab45e3d21d5eba7daaed2,SP,itarare,260,2,380.44,3,2,5,Loyal Customers
+d0c8fa169b9f2995d6a1692a0e3aae32,MA,bacuri,249,2,379.71,3,2,5,Loyal Customers
+5a30802342302d5bcef2bade8d40d847,SP,sao jose dos campos,265,2,378.86,3,2,5,Loyal Customers
+98e3117841a2431959d17808f04bf23c,SP,jundiai,44,3,378.31,5,3,5,Champions
+52b8fc428690f8974a3d3ff3a162f7b7,SC,sao jose,9,2,377.78,5,2,5,Champions
+a9e4348b76f85861ada324e72dc92aca,MT,rondonopolis,145,2,377.15,4,2,5,Champions
+7cbf84875196ee1d04dc880ebbfaa7ef,SP,sao jose dos campos,118,2,376.42,4,2,5,Champions
+e9a6501768a8cc1125752e157da21cc1,SP,santos,45,2,376.03,5,2,5,Champions
+dc6502a8fc5ef5239994a36192e7a0ca,TO,palmas,118,2,375.64,4,2,5,Champions
+9aae8213ff9bc04cc3ce48b85f43a173,RJ,itaborai,100,3,373.74,4,3,5,Champions
+76f7d40948174f5cde0fcf8e6147b59d,SP,guarulhos,128,2,373.60,4,2,5,Champions
+58f5a0b391493cf37a8c32956f14d6d1,DF,brasilia,195,2,371.78,3,2,5,Loyal Customers
+8f2fa110f45a5b5592f1593842b7e87d,SP,cotia,88,3,371.48,5,3,5,Champions
+6f64406ed5cfa4a2d9bd35e91bfd6587,PR,curitiba,210,3,371.28,3,3,5,Loyal Customers
+6a9e15d6fa8ce1cabf193c21aa577f64,SP,lorena,30,3,370.61,5,3,5,Champions
+6223bdc5aab952ee49dea3511f89e7ec,PR,araucaria,244,2,370.56,3,2,5,Loyal Customers
+48625b68a29dcfc3aba4b5147e0625aa,RJ,rio de janeiro,211,2,370.32,3,2,5,Loyal Customers
+c385f43894ac5ac31c50339ccf16e8f0,SP,sao paulo,194,2,369.72,3,2,5,Loyal Customers
+944779ed5e0464b49fbb2108382b0ddf,SC,itapema,32,2,369.21,5,2,5,Champions
+cc47f99364c6a2b50a87c1bbb3e4f0f8,RJ,rio de janeiro,152,2,367.93,4,2,5,Champions
+8322ac348d132588470c5e8cc56b2bb8,SP,assis,167,2,367.79,4,2,5,Champions
+7ac70e85ee5c115fca1147ee0f59616e,PR,ponta grossa,46,2,367.59,5,2,5,Champions
+bba29bdc2bd4deeb7bba3c61ea98e012,GO,goiania,52,2,367.12,5,2,5,Champions
+409379e6e577c89589dade402e6c2522,RS,alegrete,187,2,366.99,3,2,5,Loyal Customers
+684fdd89d877968793cfb9c8f7ef7874,SP,jundiai,114,2,366.15,4,2,5,Champions
+5c2b5c09534917d37857557d37ed9205,MG,espera feliz,79,2,366.00,5,2,5,Champions
+723bb8aa118da56cd7644aa593d197f9,SP,sao paulo,74,2,365.77,5,2,5,Champions
+417021b1b4553c55daa22f17dbf37cdc,RJ,rio de janeiro,157,2,365.55,4,2,5,Champions
+65d6b6a1113bd6152e3307e99c5104c9,SP,osasco,189,2,365.40,3,2,5,Loyal Customers
+a53c5bbb7be8b7a0f586d31c2bc499ef,SP,indaiatuba,11,2,365.32,5,2,5,Champions
+5af895ee7ff98368a5bf6faeddd18cec,RJ,rio de janeiro,188,2,364.66,3,2,5,Loyal Customers
+2a36404701b15c414647a2ec2102baba,MT,comodoro,57,2,364.63,5,2,5,Champions
+2f118e666b41b76a61d8cdbbc19f7735,SP,bilac,66,2,364.63,5,2,5,Champions
+d2c30c00f9787faf7349ea558c153613,BA,valente,79,2,364.24,5,2,5,Champions
+e38a9d13896946501404c6d82790728c,RS,xangri-la,267,2,364.16,3,2,5,Loyal Customers
+b643c19d91a65d73f94ba8e037668986,RJ,rio de janeiro,236,2,363.82,3,2,5,Loyal Customers
+7ad04c71bfca958e6f2ec44bce34e2da,SP,sao paulo,15,2,363.74,5,2,5,Champions
+779f7ec7155dfd74a8425e40c4d34497,SP,caieiras,77,2,363.69,5,2,5,Champions
+e68e1b61896163cdd7f8e07b2ae814c9,RJ,rio de janeiro,140,3,363.69,4,3,5,Champions
+3d50a44231c2a153219cef76ee3e445d,RJ,rio de janeiro,194,2,363.26,3,2,5,Loyal Customers
+1650819cd492bbf4b9d189c7d4126475,RN,natal,228,2,362.84,3,2,5,Loyal Customers
+a4e8a2fb3d4d783c8eec5bf1ea80d3c6,SP,guaratingueta,170,2,362.78,4,2,5,Champions
+9099c659f8cd764e87a1482d258fcec9,PR,andira,189,2,362.10,3,2,5,Loyal Customers
+dc1e294dceea9fbe6bd8646954e03c95,RJ,paty do alferes,213,2,361.67,3,2,5,Loyal Customers
+b3a34bbf1a1d11885918ad3ad99083ae,BA,valenca,47,2,360.73,5,2,5,Champions
+5ff735d120cf4ec4adefd9766f703bf5,RJ,iguaba grande,161,2,360.19,4,2,5,Champions
+b8beb7a6bfb7ed884386a8da46be8f8e,MG,ituiutaba,49,2,360.12,5,2,5,Champions
+bd86b1862fe796149a4d2af57bd85451,BA,barra do tarrachil,89,3,359.94,5,3,5,Champions
+e4971a4defaf07a1d7f2ff615a32c809,SP,sao paulo,27,2,359.40,5,2,5,Champions
+b079e8a1977edd900b4522be9dec0245,RJ,rio de janeiro,222,2,358.72,3,2,5,Loyal Customers
+f145d50379275ab9931636f83b0102eb,SE,aracaju,40,2,358.67,5,2,5,Champions
+d7bf7cfe09c3d0f40e1cabde2dc17fd4,SP,sorocaba,68,2,358.49,5,2,5,Champions
+bf087cbc0138d7066e1c41d1a97973dd,RJ,mesquita,68,2,358.44,5,2,5,Champions
+f170c6e04c4cdf9219fc5c669b10f506,ES,linhares,234,2,357.96,3,2,5,Loyal Customers
+2e08911037fe7ec67377711eee1fdbf3,RS,bento goncalves,187,2,357.78,3,2,5,Loyal Customers
+a1a374f4c131638dc698c76bebd11769,SP,sao paulo,215,2,357.04,3,2,5,Loyal Customers
+c0842fc6a034863db2d8479df8435492,SP,sao paulo,120,2,356.85,4,2,5,Champions
+c76dbe63126a89c815fe9716acfdb4a1,PR,cascavel,108,2,356.46,4,2,5,Champions

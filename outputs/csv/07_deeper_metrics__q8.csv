@@ -1,0 +1,7 @@
+scope,review_count,avg_review_score,delivered_orders,reviewed_delivered_orders,delivered_orders_reviewed_pct,reviews_with_delivery_lag,avg_days_from_delivery_to_review
+Overall,99224,4.086,96478,95832,99.33,,
+5,57066,,,,,57059,3.46
+4,18987,,,,,18987,3.24
+3,7961,,,,,7961,2.71
+2,2941,,,,,2941,1.69
+1,9406,,,,,9405,-0.55

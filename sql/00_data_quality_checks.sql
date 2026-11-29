@@ -30,9 +30,7 @@ ORDER BY row_count DESC;
 SELECT
     MIN(order_purchase_timestamp)   AS earliest_order,
     MAX(order_purchase_timestamp)   AS latest_order,
-    DATEDIFF('day',
-        MIN(order_purchase_timestamp),
-        MAX(order_purchase_timestamp))  AS date_span_days,
+    ((MAX(order_purchase_timestamp))::date - (MIN(order_purchase_timestamp))::date)  AS date_span_days,
     COUNT(DISTINCT order_id)        AS total_orders
 FROM orders;
 

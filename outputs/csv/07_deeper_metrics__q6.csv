@@ -1,0 +1,11 @@
+dimension,bucket,product_count,rated_products,avg_units_sold_per_product,avg_review_score
+Photos,0,0,0,,
+Photos,1,16489,16306,3.38,4.043
+Photos,2–3,10123,10001,3.38,4.107
+Photos,4+,5729,5670,3.59,4.122
+Photos,Unknown,610,595,2.60,3.931
+Description length,Q1,8090,7994,3.19,4.021
+Description length,Q2,8127,8038,3.53,4.076
+Description length,Q3,8043,7951,3.45,4.080
+Description length,Q4,8081,7994,3.50,4.131
+Description length,Unknown,610,595,2.60,3.931

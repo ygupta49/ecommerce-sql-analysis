@@ -1,5 +1,5 @@
 # Customer Revenue Intelligence: End-to-End SQL Analysis
-### Brazilian E-Commerce (Olist) — 100K+ Orders · 8 Tables · 6 Analysis Phases
+### Brazilian E-Commerce (Olist) — 99,441 Orders · 8 Tables · PostgreSQL
 
 ---
 
@@ -7,33 +7,50 @@
 
 This project delivers a structured analytical framework for a mid-size e-commerce retailer's
 commercial analytics team. Using the **Olist Brazilian E-Commerce Dataset** (Kaggle), it
-answers six critical business questions across revenue performance, customer behavior,
-operational efficiency, and seller reliability — directly informing Q3 planning decisions.
+examines revenue, customer behavior, seller reliability, delivery, payments, and freight
+to inform commercial and operational planning.
 
 **Dataset:** [Olist E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
-~100K anonymized orders (2016–2018), 8 relational tables, Brazilian market.
+99,441 anonymized orders (2016–2018), 8 relational tables, Brazilian market.
 
 ---
 
 ## Repository Structure
 
-```
+```text
 ecommerce-sql-analysis/
-│
 ├── README.md
+├── CHANGELOG.md
+├── RESULTS.md
 ├── data/
-│   └── schema_diagram.png          ← ERD showing all 8 table relationships
+│   ├── schema_diagram.png
+│   └── schema_diagram.svg
 ├── sql/
-│   ├── 00_data_quality_checks.sql  ← Row counts, nulls, orphan records, distributions
-│   ├── 01_revenue_analysis.sql     ← GMV trends, category mix, payment methods
-│   ├── 02_cohort_retention.sql     ← Cohort matrix, repeat purchase rate
-│   ├── 03_rfm_segmentation.sql     ← RFM scoring, segment assignment & summary
-│   ├── 04_seller_performance.sql   ← SLA breach rates, delivery time, ranking
-│   └── 05_review_score_analysis.sql ← Delay/review correlation, category ratings
+│   ├── 00_data_quality_checks.sql
+│   ├── 01_revenue_analysis.sql
+│   ├── 02_cohort_retention.sql
+│   ├── 03_rfm_segmentation.sql
+│   ├── 04_seller_performance.sql
+│   ├── 05_review_score_analysis.sql
+│   ├── 06_dashboard_kpis.sql
+│   └── 07_deeper_metrics.sql
+├── pipeline/
+│   ├── README.md
+│   ├── schema.sql
+│   ├── run_all.py
+│   └── readme_evidence.sql
+├── generate_charts.py
+├── generate_new_charts.py
 ├── outputs/
+│   ├── csv/                       # Query results and MANIFEST.csv
+│   ├── category_analysis.png
 │   ├── cohort_retention_matrix.png
-│   ├── rfm_segment_distribution.png
-│   └── monthly_revenue_trend.png
+│   ├── distance_vs_delivery.png
+│   ├── executive_dashboard.png
+│   ├── monthly_revenue_trend.png
+│   ├── revenue_by_state.png
+│   ├── review_score_analysis.png
+│   └── rfm_segment_distribution.png
 └── docs/
     └── executive_summary.pdf
 ```
@@ -42,33 +59,37 @@ ecommerce-sql-analysis/
 
 ## Key Findings
 
-### 1. Revenue is Heavily Concentrated in Q4 / Nov–Dec
-Monthly GMV analysis (with LAG-based MoM growth) shows a pronounced November spike
-driven by Black Friday. The top 3 categories — **health_beauty**, **watches_gifts**, and
-**bed_bath_table** — account for ~28% of total platform revenue. Categories like
-**computers_accessories** punch above their weight on Average Order Value (R$180+ AOV).
+### 1. Three Categories Account for Over a Quarter of Revenue
+**Health and beauty**, **watches and gifts**, and **bed and bath** account for **25.86% of item-price revenue** and **25.27% of GMV including freight**. Average order value is **R$160.24 with freight** and **R$137.42 on item price** across 98,199 orders with item rows, excluding canceled and unavailable orders.
 
 ### 2. Retention Drops Sharply After Month 0
-Cohort analysis reveals that while Month 0 (acquisition) retention is 100% by definition,
-**Month 1 retention averages just 3–4%** across cohorts — indicating the platform skews
-heavily toward one-time transactional purchases rather than repeat engagement. Only
-~3% of customers place more than one order, making first-purchase experience critical.
+Month 0 retention is 100% by definition. **Month 1 retention is 0.48% pooled** (427 of 88,488 eligible customers), with individual cohorts in the retention matrix ranging from 0.22% to 0.71%. **3.04% of customers** (2,888 of 94,990) placed more than one order during the observation window. Later cohorts had less time to return.
 
 ### 3. RFM Segmentation Uncovers a Lopsided Value Distribution
-Champions and Loyal Customers (~8% of the customer base) generate approximately
-**45–50% of total platform revenue**. The "At Risk" and "Cannot Lose" segments represent
-high-value customers with recency decay — prime candidates for win-back campaigns.
-The majority of customers (60%+) fall into Hibernating or Lost segments.
+In the RFM population, **96.96% of customers** have placed one order. The 3.04% who ordered more than once generate **5.66% of revenue**. Champions and Loyal Customers together account for 1.96% of customers and 3.74% of revenue. The five one-order segments each hold 19.32% to 19.52% of customers. Frequency uses fixed bands of 1, 2, and 3+ orders, as documented in `CHANGELOG.md`.
 
-### 4. Delivery Delays Directly Tank Review Scores
-Orders delivered **on time or early** average a **4.3★ review score**. Orders that arrive
-15+ days late average **2.1★** — a 50% score collapse. Late deliveries account for roughly
-8% of all delivered orders but generate ~30% of 1-star reviews.
+### 4. Late Deliveries Receive Lower Review Scores
+Orders delivered on time or early average **4.294★**. Orders that arrive 15 or more calendar days late average **1.723★** (1,335 reviewed orders). **8.11%** of delivered orders with dates arrived after the estimate timestamp. Late orders account for 31.15% of all orders with a latest review of one star and 37.86% of such orders among dated deliveries.
 
-### 5. 20% of Sellers Generate 80% of Revenue (Pareto Effect)
-RANK() and NTILE analysis confirms that the top revenue decile of sellers drives the
-majority of GMV. Meanwhile, ~15% of active sellers exhibit both low revenue contribution
-AND SLA breach rates above 30% — these are flagged as "High Priority Review" accounts.
+### 5. The Top 20% of Sellers Generate 82.61% of Item-Price Revenue
+The top revenue decile accounts for **67.50%** of item-price revenue across 3,053 sellers with sales. Among 1,864 eligible sellers, 37 (1.98%) fall below the eligible sellers' 25th revenue percentile and have SLA breach rates above 30%, earning a High Priority Review flag.
+
+### 6. Freight Averages 30.85% of Item Price Across Orders
+Freight is **16.61% of total item price** and averages **R$22.82 per order**. Averaging the freight-to-item-price ratio across individual orders gives **30.85%**. Among the states with the most orders, that order-level average is **38.47% in Bahia** and **25.14% in São Paulo**.
+
+### 7. Installments Are Common on Credit Card Orders
+Credit cards account for **78.34% of payment value** across 76,505 orders that used a card. **66.88% of those orders** had a card payment in more than one installment, and card payments averaged **3.51 installments**.
+
+### 8. Longer Routes Take More Time, With Lateness Peaking Before the Farthest Bucket
+Average delivery time rises from **7.50 days** under 250 km to **23.34 days** at 2,500 km or more. The late rate peaks at **13.29%** for 1,500 to under 2,500 km, then falls to **11.70%** in the farthest bucket, which contains 880 orders. Distance is estimated from the first seller's and customer's ZIP prefixes.
+
+### 9. One-Star Reviews Arrive Before Delivery on Average
+For delivered orders with review and delivery timestamps, customers submitted **one-star reviews 0.55 days before delivery** on average and **five-star reviews 3.46 days after delivery**. Overall, 99.33% of delivered orders received at least one review.
+
+### 10. Q4 Accounts for 39.47% of 2017 GMV
+November 2017 GMV rose **53.28%** from October, from **R$764,756.03** to **R$1,172,191.68**. The fourth quarter generated **R$2,798,474.48**, or **39.47%** of full-year 2017 GMV.
+
+Query and CSV references for each claim are in [RESULTS.md](RESULTS.md).
 
 ---
 
@@ -81,12 +102,11 @@ AND SLA breach rates above 30% — these are flagged as "High Priority Review" a
 | Window Functions (`LAG`, `RANK`, `NTILE`, `SUM OVER`) | MoM growth, seller ranking, RFM scoring, running totals |
 | Aggregations (`SUM`, `COUNT`, `AVG`, `PERCENTILE_CONT`) | KPIs throughout |
 | `CASE` Statements | RFM segments, delay buckets, review flags, SLA breaches |
-| Date Functions (`DATEDIFF`, `DATE_TRUNC`, `EXTRACT`) | Cohort periods, delivery time, monthly grouping |
+| Date Functions (date subtraction, `DATE_TRUNC`, `EXTRACT`) | Cohort periods, delivery time, monthly grouping |
 | Subqueries | Nested segmentation, reference date for RFM |
 | `HAVING`, `GROUP BY`, `ORDER BY` | All category/seller rollups |
 
-**SQL Dialect:** Standard SQL (PostgreSQL-compatible). Minor adjustments needed for MySQL
-(replace `DATEDIFF('day', ...)` with `DATEDIFF(date1, date2)`) or BigQuery.
+**SQL dialect** PostgreSQL. The pipeline was tested on PostgreSQL 16.2.
 
 ---
 
@@ -98,31 +118,15 @@ https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 ```
 Download and extract all 8 CSV files.
 
-### 2. Create Tables & Load Data (PostgreSQL)
-```sql
--- Example: create and load the orders table
-CREATE TABLE orders (
-    order_id                        VARCHAR(32) PRIMARY KEY,
-    customer_id                     VARCHAR(32),
-    order_status                    VARCHAR(20),
-    order_purchase_timestamp        TIMESTAMP,
-    order_approved_at               TIMESTAMP,
-    order_delivered_carrier_date    TIMESTAMP,
-    order_delivered_customer_date   TIMESTAMP,
-    order_estimated_delivery_date   TIMESTAMP
-);
+### 2. Load Data and Run the Analysis
 
-COPY orders FROM '/path/to/olist_orders_dataset.csv'
-    CSV HEADER DELIMITER ',';
-```
-Repeat for all 8 tables: `customers`, `order_items`, `sellers`, `products`,
-`order_payments`, `order_reviews`, `geolocation`.
+Use a dedicated PostgreSQL database and follow the [pipeline setup](pipeline/README.md).
 
-### 3. Run Queries in Order
+```bash
+DATABASE_URL=postgresql://user:pass@host/dbname python3 pipeline/run_all.py --data-dir /path/to/olist_csvs
 ```
-00 → 01 → 02 → 03 → 04 → 05
-```
-Each file is self-contained with CTEs; no persistent temp tables required.
+
+The runner loads the tables, runs the numbered phases, and writes the results to `outputs/csv/`. Pass `--charts` to rebuild the scripted charts.
 
 ---
 
@@ -142,8 +146,8 @@ Each file is self-contained with CTEs; no persistent temp tables required.
 ---
 
 ## Data Quality Notes
-- ~600 orders have no matching payment record (flagged in Phase 1)
-- ~3% of delivered orders are missing a `order_delivered_customer_date`
+- 1 order has no matching payment record (flagged in Phase 1)
+- 8 of 96,478 delivered orders (0.008%) are missing `order_delivered_customer_date`; about 3% of all orders are, mostly undelivered or canceled
 - Product categories use Portuguese names; an English translation table is
   available in the original Kaggle dataset
 - The `geolocation` table has duplicate zip codes — aggregate before joining

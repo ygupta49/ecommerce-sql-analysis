@@ -19,19 +19,13 @@ WITH seller_delivery AS (
         o.order_estimated_delivery_date,
 
         -- Actual transit time: purchase → delivered to customer
-        DATEDIFF('day',
-            o.order_purchase_timestamp,
-            o.order_delivered_customer_date)            AS actual_delivery_days,
+        ((o.order_delivered_customer_date)::date - (o.order_purchase_timestamp)::date)            AS actual_delivery_days,
 
         -- Estimated transit time
-        DATEDIFF('day',
-            o.order_purchase_timestamp,
-            o.order_estimated_delivery_date)            AS estimated_delivery_days,
+        ((o.order_estimated_delivery_date)::date - (o.order_purchase_timestamp)::date)            AS estimated_delivery_days,
 
         -- Delay: positive = late, negative = early
-        DATEDIFF('day',
-            o.order_estimated_delivery_date,
-            o.order_delivered_customer_date)            AS delay_days,
+        ((o.order_delivered_customer_date)::date - (o.order_estimated_delivery_date)::date)            AS delay_days,
 
         -- SLA breach flag
         CASE
@@ -55,10 +49,8 @@ SELECT
     ROUND(AVG(delay_days), 1)                       AS avg_delay_days,
     SUM(is_late)                                    AS late_orders,
     ROUND(SUM(is_late) * 100.0 / COUNT(*), 2)       AS sla_breach_rate_pct,
-    ROUND(PERCENTILE_CONT(0.5) WITHIN GROUP
-          (ORDER BY actual_delivery_days), 1)       AS median_delivery_days,
-    ROUND(PERCENTILE_CONT(0.95) WITHIN GROUP
-          (ORDER BY actual_delivery_days), 1)       AS p95_delivery_days
+    ROUND((PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY actual_delivery_days))::numeric, 1)       AS median_delivery_days,
+    ROUND((PERCENTILE_CONT(0.95) WITHIN GROUP (ORDER BY actual_delivery_days))::numeric, 1)       AS p95_delivery_days
 FROM seller_delivery
 GROUP BY seller_id, seller_state, seller_city
 HAVING COUNT(DISTINCT order_id) >= 10            -- Exclude low-volume sellers
@@ -141,31 +133,37 @@ seller_reviews AS (
     JOIN order_reviews r  ON o.order_id  = r.order_id
     GROUP BY oi.seller_id
 )
+-- Fixed for PostgreSQL: PERCENTILE_CONT is an ordered-set aggregate, not a window
+-- function, so the 25th percentile is computed once in its own CTE.
+, seller_base AS (
+    SELECT sr.seller_id, s.seller_state, sr.total_revenue, sr.total_orders,
+           sl.sla_breach_pct, rv.avg_review_score
+    FROM seller_revenue sr
+    JOIN seller_sla     sl ON sr.seller_id = sl.seller_id
+    JOIN seller_reviews rv ON sr.seller_id = rv.seller_id
+    JOIN sellers         s ON sr.seller_id = s.seller_id
+    WHERE sl.delivered_orders >= 5
+),
+revenue_p25 AS (
+    SELECT PERCENTILE_CONT(0.25) WITHIN GROUP (ORDER BY total_revenue) AS p25
+    FROM seller_base
+)
 SELECT
-    sr.seller_id,
-    s.seller_state,
-    sr.total_revenue,
-    sr.total_orders,
-    sl.sla_breach_pct,
-    rv.avg_review_score,
+    b.seller_id,
+    b.seller_state,
+    b.total_revenue,
+    b.total_orders,
+    b.sla_breach_pct,
+    b.avg_review_score,
     CASE
-        WHEN sr.total_revenue < PERCENTILE_CONT(0.25) WITHIN GROUP
-             (ORDER BY sr.total_revenue) OVER ()
-         AND sl.sla_breach_pct > 30
-        THEN 'High Priority Review'
-        WHEN sl.sla_breach_pct > 50
-        THEN 'SLA Critical'
-        WHEN sr.total_revenue < PERCENTILE_CONT(0.25) WITHIN GROUP
-             (ORDER BY sr.total_revenue) OVER ()
-        THEN 'Low Revenue'
+        WHEN b.total_revenue < q.p25 AND b.sla_breach_pct > 30 THEN 'High Priority Review'
+        WHEN b.sla_breach_pct > 50                             THEN 'SLA Critical'
+        WHEN b.total_revenue < q.p25                           THEN 'Low Revenue'
         ELSE 'Standard'
     END AS performance_flag
-FROM seller_revenue sr
-JOIN seller_sla     sl ON sr.seller_id = sl.seller_id
-JOIN seller_reviews rv ON sr.seller_id = rv.seller_id
-JOIN sellers         s ON sr.seller_id = s.seller_id
-WHERE sl.delivered_orders >= 5
-ORDER BY sl.sla_breach_pct DESC, sr.total_revenue ASC;
+FROM seller_base b
+CROSS JOIN revenue_p25 q
+ORDER BY b.sla_breach_pct DESC, b.total_revenue ASC;
 
 
 -- ─────────────────────────────────────────────
@@ -174,19 +172,12 @@ ORDER BY sl.sla_breach_pct DESC, sr.total_revenue ASC;
 SELECT
     c.customer_state,
     COUNT(DISTINCT o.order_id)                          AS total_orders,
-    ROUND(AVG(DATEDIFF('day',
-        o.order_purchase_timestamp,
-        o.order_delivered_customer_date)), 1)           AS avg_delivery_days,
-    ROUND(PERCENTILE_CONT(0.5) WITHIN GROUP
-          (ORDER BY DATEDIFF('day',
-              o.order_purchase_timestamp,
-              o.order_delivered_customer_date)), 1)     AS median_delivery_days,
+    ROUND(AVG(((o.order_delivered_customer_date)::date - (o.order_purchase_timestamp)::date)), 1)           AS avg_delivery_days,
+    ROUND((PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY ((o.order_delivered_customer_date)::date - (o.order_purchase_timestamp)::date)))::numeric, 1)     AS median_delivery_days,
     ROUND(SUM(CASE WHEN o.order_delivered_customer_date
                         > o.order_estimated_delivery_date
                    THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2) AS late_delivery_pct,
-    RANK() OVER (ORDER BY AVG(DATEDIFF('day',
-        o.order_purchase_timestamp,
-        o.order_delivered_customer_date)) DESC)        AS slowest_state_rank
+    RANK() OVER (ORDER BY AVG(((o.order_delivered_customer_date)::date - (o.order_purchase_timestamp)::date)) DESC)        AS slowest_state_rank
 FROM orders o
 JOIN customers c ON o.customer_id = c.customer_id
 WHERE o.order_status = 'delivered'
@@ -208,9 +199,7 @@ SELECT
                         > o.order_estimated_delivery_date
                    THEN 1 ELSE 0 END) * 100.0
           / COUNT(*), 2)                             AS late_pct,
-    ROUND(AVG(DATEDIFF('day',
-              o.order_estimated_delivery_date,
-              o.order_delivered_customer_date)), 1)  AS avg_delay_days,
+    ROUND(AVG(((o.order_delivered_customer_date)::date - (o.order_estimated_delivery_date)::date)), 1)  AS avg_delay_days,
     LAG(ROUND(SUM(CASE WHEN o.order_delivered_customer_date
                             > o.order_estimated_delivery_date
                        THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2))

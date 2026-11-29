@@ -1,0 +1,8 @@
+day_of_week_num,day_name,total_orders,total_gmv,avg_order_value
+0,Sunday   ,11831,1844500.70,138.19
+1,Monday   ,15978,2577565.36,140.94
+2,Tuesday  ,15758,2521581.80,138.95
+3,Wednesday,15350,2450969.03,139.94
+4,Thursday ,14571,2327064.14,139.24
+5,Friday   ,13948,2270066.01,142.08
+6,Saturday ,10763,1743779.99,143.95

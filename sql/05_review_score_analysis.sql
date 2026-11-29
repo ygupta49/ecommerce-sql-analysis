@@ -1,6 +1,21 @@
 -- ============================================================
 -- 05_REVIEW_SCORE_ANALYSIS.SQL
--- Olist E-Commerce | Phase 6: Review Score Predictors
+-- Olist E-Commerce | Phase 6: Review Score Predictors  (corrected copy)
+--
+-- CHANGES vs the original file (see CHANGELOG.md):
+--  1. DATEDIFF('day', ...) replaced with date subtraction.
+--  2. Section 2: the old CASE sent every order that was late by LESS THAN a
+--     calendar day, plus every order 15+ days late, into the ELSE branch
+--     labelled 'Late 15+ days'. There is now an explicit same-day bucket and
+--     an explicit 15+ bucket, and no ELSE.
+--  3. 547 orders carry more than one review. Sections 2 and 3 use ONE
+--     review per order: the most recent (review_creation_date, then
+--     review_answer_timestamp, then review_id).
+--  4. Section 3 also reports how many 1-star reviews were for late orders.
+--  5. Section 4: the category query grouped by (category, score) and then
+--     applied HAVING COUNT(*) >= 50 to score groups (max 5), so it returned
+--     nothing. It now groups by category and uses a review-weighted average.
+-- ============================================================
 -- ============================================================
 
 -- ─────────────────────────────────────────────
@@ -10,9 +25,7 @@ SELECT
     review_score,
     COUNT(*)                                           AS review_count,
     ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER (), 2) AS pct_of_reviews,
-    ROUND(AVG(DATEDIFF('day',
-        o.order_purchase_timestamp,
-        r.review_creation_date)), 1)                   AS avg_days_to_review
+    ROUND(AVG(((r.review_creation_date)::date - (o.order_purchase_timestamp)::date)), 1)                   AS avg_days_to_review
 FROM order_reviews r
 JOIN orders o ON r.order_id = o.order_id
 GROUP BY review_score
@@ -23,32 +36,32 @@ ORDER BY review_score;
 -- 2. DELIVERY DELAY vs. REVIEW SCORE
 --    Core hypothesis: late orders = bad reviews
 -- ─────────────────────────────────────────────
-WITH delivery_review AS (
+WITH latest_review AS (
+    SELECT DISTINCT ON (order_id) order_id, review_score
+    FROM order_reviews
+    ORDER BY order_id, review_creation_date DESC, review_answer_timestamp DESC, review_id
+),
+delivery_review AS (
     SELECT
         o.order_id,
         r.review_score,
-        DATEDIFF('day',
-            o.order_estimated_delivery_date,
-            o.order_delivered_customer_date)  AS delay_days,
-        DATEDIFF('day',
-            o.order_purchase_timestamp,
-            o.order_delivered_customer_date)  AS actual_delivery_days,
+        (o.order_delivered_customer_date::date - o.order_estimated_delivery_date::date) AS delay_days,
         CASE
-            WHEN o.order_delivered_customer_date
-                 <= o.order_estimated_delivery_date THEN 'On Time / Early'
-            WHEN DATEDIFF('day',
-                 o.order_estimated_delivery_date,
-                 o.order_delivered_customer_date) BETWEEN 1 AND 3  THEN 'Late 1-3 days'
-            WHEN DATEDIFF('day',
-                 o.order_estimated_delivery_date,
-                 o.order_delivered_customer_date) BETWEEN 4 AND 7  THEN 'Late 4-7 days'
-            WHEN DATEDIFF('day',
-                 o.order_estimated_delivery_date,
-                 o.order_delivered_customer_date) BETWEEN 8 AND 14 THEN 'Late 8-14 days'
-            ELSE 'Late 15+ days'
+            WHEN o.order_delivered_customer_date <= o.order_estimated_delivery_date
+                 THEN 'On Time / Early'
+            WHEN o.order_delivered_customer_date::date - o.order_estimated_delivery_date::date = 0
+                 THEN 'Late, same day (under 1 day)'
+            WHEN o.order_delivered_customer_date::date - o.order_estimated_delivery_date::date BETWEEN 1 AND 3
+                 THEN 'Late 1-3 days'
+            WHEN o.order_delivered_customer_date::date - o.order_estimated_delivery_date::date BETWEEN 4 AND 7
+                 THEN 'Late 4-7 days'
+            WHEN o.order_delivered_customer_date::date - o.order_estimated_delivery_date::date BETWEEN 8 AND 14
+                 THEN 'Late 8-14 days'
+            WHEN o.order_delivered_customer_date::date - o.order_estimated_delivery_date::date >= 15
+                 THEN 'Late 15+ days'
         END AS delay_bucket
     FROM orders o
-    JOIN order_reviews r ON o.order_id = r.order_id
+    JOIN latest_review r ON o.order_id = r.order_id
     WHERE o.order_status = 'delivered'
       AND o.order_delivered_customer_date IS NOT NULL
       AND o.order_estimated_delivery_date IS NOT NULL
@@ -67,17 +80,23 @@ FROM delivery_review
 GROUP BY delay_bucket
 ORDER BY
     CASE delay_bucket
-        WHEN 'On Time / Early'   THEN 1
-        WHEN 'Late 1-3 days'     THEN 2
-        WHEN 'Late 4-7 days'     THEN 3
-        WHEN 'Late 8-14 days'    THEN 4
-        WHEN 'Late 15+ days'     THEN 5
+        WHEN 'On Time / Early'              THEN 1
+        WHEN 'Late, same day (under 1 day)' THEN 2
+        WHEN 'Late 1-3 days'                THEN 3
+        WHEN 'Late 4-7 days'                THEN 4
+        WHEN 'Late 8-14 days'               THEN 5
+        WHEN 'Late 15+ days'                THEN 6
     END;
 
 
 -- ─────────────────────────────────────────────
 -- 3. PERCENTAGE OF ORDERS WITH REVIEWS < 3 STARS
 -- ─────────────────────────────────────────────
+WITH latest_review AS (
+    SELECT DISTINCT ON (order_id) order_id, review_score
+    FROM order_reviews
+    ORDER BY order_id, review_creation_date DESC, review_answer_timestamp DESC, review_id
+)
 SELECT
     COUNT(*)                                                        AS total_reviewed_orders,
     SUM(CASE WHEN r.review_score < 3  THEN 1 ELSE 0 END)           AS below_3_star,
@@ -86,8 +105,16 @@ SELECT
     ROUND(SUM(CASE WHEN r.review_score < 3 THEN 1 ELSE 0 END)
           * 100.0 / COUNT(*), 2)                                   AS pct_below_3_stars,
     ROUND(SUM(CASE WHEN r.review_score = 1 THEN 1 ELSE 0 END)
-          * 100.0 / COUNT(*), 2)                                   AS pct_one_star
-FROM order_reviews r
+          * 100.0 / COUNT(*), 2)                                   AS pct_one_star,
+    -- late deliveries among 1-star reviews (needs a delivery date)
+    SUM(CASE WHEN r.review_score = 1 AND o.order_delivered_customer_date IS NOT NULL THEN 1 ELSE 0 END) AS one_star_with_delivery_date,
+    SUM(CASE WHEN r.review_score = 1 AND o.order_delivered_customer_date > o.order_estimated_delivery_date THEN 1 ELSE 0 END) AS one_star_late,
+    ROUND(100.0 * SUM(CASE WHEN r.review_score = 1 AND o.order_delivered_customer_date > o.order_estimated_delivery_date THEN 1 ELSE 0 END)
+          / NULLIF(SUM(CASE WHEN r.review_score = 1 AND o.order_delivered_customer_date IS NOT NULL THEN 1 ELSE 0 END), 0), 2) AS pct_of_one_star_that_were_late,
+    -- late share of ALL delivered orders with a delivery date and review
+    ROUND(100.0 * SUM(CASE WHEN o.order_delivered_customer_date > o.order_estimated_delivery_date THEN 1 ELSE 0 END)
+          / NULLIF(SUM(CASE WHEN o.order_delivered_customer_date IS NOT NULL THEN 1 ELSE 0 END), 0), 2) AS pct_of_reviewed_orders_late
+FROM latest_review r
 JOIN orders o ON r.order_id = o.order_id
 WHERE o.order_status = 'delivered';
 
@@ -98,23 +125,19 @@ WHERE o.order_status = 'delivered';
 WITH category_reviews AS (
     SELECT
         COALESCE(p.product_category_name, 'unknown') AS category,
-        r.review_score,
-        COUNT(*)                                       AS review_count,
-        AVG(r.review_score)                            AS avg_score
+        r.review_score
     FROM order_reviews r
     JOIN orders o        ON r.order_id  = o.order_id
     JOIN order_items oi  ON o.order_id  = oi.order_id
     JOIN products p      ON oi.product_id = p.product_id
     WHERE o.order_status = 'delivered'
-    GROUP BY COALESCE(p.product_category_name, 'unknown'), r.review_score
 )
 SELECT
     category,
-    COUNT(*)                                AS total_reviews,
+    COUNT(*)                                AS total_reviews,   -- one row per reviewed order item
     ROUND(AVG(review_score), 3)             AS avg_review_score,
-    SUM(CASE WHEN review_score <= 2 THEN review_count ELSE 0 END) AS low_reviews,
-    ROUND(SUM(CASE WHEN review_score <= 2 THEN review_count ELSE 0 END)
-          * 100.0 / SUM(review_count), 2)   AS low_score_rate_pct,
+    SUM(CASE WHEN review_score <= 2 THEN 1 ELSE 0 END) AS low_reviews,
+    ROUND(SUM(CASE WHEN review_score <= 2 THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2) AS low_score_rate_pct,
     RANK() OVER (ORDER BY AVG(review_score) ASC) AS worst_category_rank
 FROM category_reviews
 GROUP BY category

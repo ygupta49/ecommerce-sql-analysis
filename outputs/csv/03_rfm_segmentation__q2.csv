@@ -1,0 +1,10 @@
+rfm_segment,customer_count,pct_of_customers,avg_recency_days,avg_frequency,avg_monetary_value,total_revenue,pct_of_revenue
+Promising,18403,19.38,141.6,1.00,165.61,3047654.44,19.37
+About to Sleep,18423,19.40,322.4,1.00,164.12,3023494.83,19.21
+Recent Customers,18354,19.32,51.2,1.00,163.73,3005091.62,19.10
+Lost (one-time),18542,19.52,480.4,1.00,160.50,2975989.72,18.91
+Need Attention,18374,19.34,226.2,1.00,152.01,2793081.21,17.75
+Champions,1006,1.06,94.1,2.19,373.03,375267.76,2.38
+Cannot Lose Them,778,0.82,387.5,2.08,356.38,277262.49,1.76
+Loyal Customers,852,0.90,189.2,2.07,250.08,213071.48,1.35
+At Risk,251,0.26,395.2,2.06,98.06,24613.48,0.16
