@@ -1,6 +1,6 @@
 # Changelog
 
-Scope: minimum repair. Existing structure, charts and look kept. Tested on PostgreSQL 16.2 in a clean database. The original repo was not edited.
+I limited the fixes to the issues below, kept the existing structure and chart style, and tested on PostgreSQL 16.2 in a clean database. I made the initial fixes in a separate copy.
 
 ## Confirmed errors fixed
 | File | Problem | Fix |
@@ -39,7 +39,7 @@ Unchanged because they reproduce: 4.3 stars on time, 8% late, R$160 AOV, R$15.7M
 Regenerated: review_score_analysis, cohort_retention_matrix, rfm_segment_distribution, executive_dashboard. Kept after checking their values against outputs/csv: category_analysis (revenue, share, orders, item price match 01 q2), revenue_by_state (GMV and per-order AOV match 01 q4; SP 41.9% of orders), monthly_revenue_trend (GMV and MoM match 01 q1).
 
 ## Notes
-- Numbers come from the public Olist CSVs. Monthly GMV can differ from your own export by up to 0.1%.
+- Numbers come from the public Olist CSVs. Depending on the export, monthly GMV can differ by up to 0.1%.
 - Tie-dependent results (RFM on the old key) can vary by engine; the new rules avoid ties by adding a stable tiebreaker.
 - docs/executive_summary.pdf is rebuilt with the same layout and style. Updated: PostgreSQL line, 320% to 290%, retention, RFM method and segment table, untested causes softened (Black Friday, Q4 cohorts, benchmark, Q3 2018 truncation).
 - Two label fixes on otherwise unchanged charts (their source code is not in the repo, so the text was repainted on the PNG, values untouched): category_analysis.png title now reads "Orders vs average item price" (the axis is avg_item_price); monthly_revenue_trend.png peak annotation now reads "Nov 2017 peak R$1.17M" (the untested "Black Friday" cause and a missing-glyph box were removed).
