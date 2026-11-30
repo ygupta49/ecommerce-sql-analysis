@@ -1,0 +1,4 @@
+window_days,eligible_customers,repeated_within_window,repeat_within_window_pct
+30,89686,1436,1.60
+90,77568,1792,2.31
+180,58101,1832,3.15

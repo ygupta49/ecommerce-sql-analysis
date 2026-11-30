@@ -1,0 +1,2 @@
+timed_orders,orders_with_estimate,avg_delivery_days,median_delivery_days,on_or_before_estimated_date_pct,late_vs_estimate_pct,avg_days_early,avg_days_late
+96470,96470,12.56,10.22,93.23,8.11,13.01,9.55

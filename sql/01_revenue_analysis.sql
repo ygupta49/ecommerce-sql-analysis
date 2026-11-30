@@ -1,6 +1,14 @@
 -- ============================================================
--- 01_REVENUE_ANALYSIS.SQL
+-- 01_REVENUE_ANALYSIS.SQL  (corrected copy)
 -- Olist E-Commerce | Phase 2: Revenue & Category Performance
+--
+-- CHANGES vs the original file (see CHANGELOG.md):
+--  1. 'aov' averaged order_items rows, i.e. the average ITEM LINE, not the
+--     average ORDER. It is now GMV / distinct orders. The old figure is kept
+--     as avg_line_value. (Overall: R$160.29 per order, R$137.42 per item line.)
+--  2. 'unique_customers' counted customer_id, which is one per order, so it
+--     equalled the order count. It now counts customer_unique_id.
+--  Everything else is unchanged.
 -- ============================================================
 
 -- ─────────────────────────────────────────────
@@ -12,10 +20,12 @@ WITH monthly_revenue AS (
         DATE_TRUNC('month', o.order_purchase_timestamp) AS order_month,
         ROUND(SUM(oi.price + oi.freight_value), 2)      AS gmv,
         COUNT(DISTINCT o.order_id)                       AS total_orders,
-        COUNT(DISTINCT o.customer_id)                    AS unique_customers,
-        ROUND(AVG(oi.price + oi.freight_value), 2)       AS aov
+        COUNT(DISTINCT c.customer_unique_id)             AS unique_customers,
+        ROUND(SUM(oi.price + oi.freight_value) / COUNT(DISTINCT o.order_id), 2) AS aov,
+        ROUND(AVG(oi.price + oi.freight_value), 2)       AS avg_line_value
     FROM orders o
     JOIN order_items oi ON o.order_id = oi.order_id
+    JOIN customers c    ON c.customer_id = o.customer_id
     WHERE o.order_status NOT IN ('canceled', 'unavailable')
     GROUP BY DATE_TRUNC('month', o.order_purchase_timestamp)
 )
@@ -25,6 +35,7 @@ SELECT
     total_orders,
     unique_customers,
     aov,
+    avg_line_value,
     LAG(gmv) OVER (ORDER BY order_month)                            AS prev_month_gmv,
     ROUND(
         (gmv - LAG(gmv) OVER (ORDER BY order_month))
@@ -105,8 +116,8 @@ SELECT
     c.customer_state,
     COUNT(DISTINCT o.order_id)              AS total_orders,
     ROUND(SUM(oi.price + oi.freight_value), 2) AS total_gmv,
-    ROUND(AVG(oi.price + oi.freight_value), 2) AS avg_order_value,
-    COUNT(DISTINCT o.customer_id)           AS unique_customers,
+    ROUND(SUM(oi.price + oi.freight_value) / COUNT(DISTINCT o.order_id), 2) AS avg_order_value,
+    COUNT(DISTINCT c.customer_unique_id)    AS unique_customers,
     RANK() OVER (ORDER BY SUM(oi.price + oi.freight_value) DESC) AS gmv_rank
 FROM orders o
 JOIN order_items oi ON o.order_id  = oi.order_id
