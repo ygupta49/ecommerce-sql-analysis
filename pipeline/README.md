@@ -14,4 +14,4 @@ The pipeline loads the Olist CSVs using [schema.sql](schema.sql), runs the numbe
 - `--replace-tables` allows the loader to replace existing Olist tables.
 - `--charts` regenerates the four original scripted charts and the distance chart from the saved results.
 
-The committed CSVs were generated from the public mirror used in the reproduction audit. [RESULTS.md](../RESULTS.md) records the review-copy comparison and the metrics that support the README. [Olist CSV mirror](https://github.com/HariBabu0923/Olist-Brazilian-E-Commerce-Analysis-Project/tree/main/dataset/raw)
+I used the public Olist mirror to generate the committed CSVs. In [RESULTS.md](../RESULTS.md), I describe how the results compare with the earlier outputs and list the metrics that support the README. [Olist CSV mirror](https://github.com/HariBabu0923/Olist-Brazilian-E-Commerce-Analysis-Project/tree/main/dataset/raw)
