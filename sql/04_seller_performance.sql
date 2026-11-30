@@ -187,7 +187,7 @@ ORDER BY avg_delivery_days DESC;
 
 
 -- ─────────────────────────────────────────────
--- 5. MONTHLY SLA TREND — are delays improving?
+-- 5. MONTHLY SLA TREND (are delays improving?)
 -- ─────────────────────────────────────────────
 SELECT
     DATE_TRUNC('month', o.order_purchase_timestamp) AS order_month,

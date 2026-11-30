@@ -44,7 +44,7 @@ ORDER BY order_count DESC;
 
 
 -- ─────────────────────────────────────────────
--- 3. NULL AUDIT — ORDERS TABLE
+-- 3. NULL AUDIT (ORDERS TABLE)
 -- ─────────────────────────────────────────────
 SELECT
     COUNT(*)                                        AS total_rows,
@@ -58,7 +58,7 @@ FROM orders;
 
 
 -- ─────────────────────────────────────────────
--- 4. NULL AUDIT — ORDER_ITEMS TABLE
+-- 4. NULL AUDIT (ORDER_ITEMS TABLE)
 -- ─────────────────────────────────────────────
 SELECT
     COUNT(*)                                            AS total_rows,
@@ -71,7 +71,7 @@ FROM order_items;
 
 
 -- ─────────────────────────────────────────────
--- 5. ORPHAN ORDERS — no matching payment record
+-- 5. ORPHAN ORDERS (no matching payment record)
 -- ─────────────────────────────────────────────
 SELECT
     o.order_id,
@@ -84,7 +84,7 @@ ORDER BY o.order_purchase_timestamp DESC;
 
 
 -- ─────────────────────────────────────────────
--- 6. ORPHAN ORDERS — delivered but no delivery date
+-- 6. ORPHAN ORDERS (delivered but no delivery date)
 -- ─────────────────────────────────────────────
 SELECT
     COUNT(*) AS delivered_missing_date

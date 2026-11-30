@@ -1,5 +1,5 @@
 # Customer Revenue Intelligence: End-to-End SQL Analysis
-### Brazilian E-Commerce (Olist) — 99,441 Orders · 8 Tables · PostgreSQL
+### Brazilian E-Commerce (Olist), 99,441 Orders · 8 Tables · PostgreSQL
 
 ---
 
@@ -150,7 +150,7 @@ The runner loads the tables, runs the numbered phases, and writes the results to
 - 8 of 96,478 delivered orders (0.008%) are missing `order_delivered_customer_date`; about 3% of all orders are, mostly undelivered or canceled
 - Product categories use Portuguese names; an English translation table is
   available in the original Kaggle dataset
-- The `geolocation` table has duplicate zip codes — aggregate before joining
+- The `geolocation` table has duplicate zip codes. Aggregate before joining.
 
 ---
 

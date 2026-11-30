@@ -258,9 +258,9 @@
   <circle cx="200" cy="675" r="4" fill="#94a3b8"/>
   <text x="207" y="679" fill="#94a3b8" font-size="10">Indirect / optional join</text>
   <rect x="310" y="668" width="12" height="12" rx="2" fill="#fbbf24"/>
-  <text x="327" y="679" fill="#94a3b8" font-size="10">PK — Primary Key</text>
+  <text x="327" y="679" fill="#94a3b8" font-size="10">PK (Primary Key)</text>
   <rect x="310" y="686" width="12" height="12" rx="2" fill="#6ee7e7"/>
-  <text x="327" y="697" fill="#94a3b8" font-size="10">FK — Foreign Key</text>
+  <text x="327" y="697" fill="#94a3b8" font-size="10">FK (Foreign Key)</text>
 
   <!-- Dataset label -->
   <text x="1080" y="710" text-anchor="end" fill="#334155" font-size="9">Olist Brazilian E-Commerce · Kaggle · 2016–2018</text>
